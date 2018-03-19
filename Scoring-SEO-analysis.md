@@ -50,6 +50,14 @@
 | Green | 9 | >0 keyword matches | The meta description contains the focus keyword. |
 
 ### 6) Length of meta description
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 1 | No meta description | No meta description has been specified. Search engines will display copy from the page instead. |
+| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≤ 120 characters | The meta description is under X characters long. However, up to X characters are available. |
+| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≥ 156 characters | The meta description is over X characters. Reducing the length will ensure the entire description will be visible. |
+| Green | 9 | Meta description between 120 and 156 | The length of the meta description is sufficient. |
+
 ### 7) Keyword in subheadings
 ### 8) Competing links
 ### 9) Keyword in image alt attributes
