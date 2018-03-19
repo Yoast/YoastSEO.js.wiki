@@ -112,6 +112,13 @@
 | Green | 9 | All internal links are followed | This page has X internal link(s). |
 
 ### 13) Page title keyword assessment
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 2 | No keyword matches in the SEO title | The focus keyword X does not appear in the SEO title. |
+| Orange | 6 | SEO title contains the focus keyword (but not at beginning) | The SEO title contains the focus keyword, but it does not appear at the beginning; try and move it to the beginning. |
+| Green | 9 | SEO title contains the focus keyword at beginning | The SEO title contains the focus keyword, at the beginning which is considered to improve rankings. |
+
 ### 14) Title width
 ### 15) URL keyword assessment
 ### 16) URL length assessment
