@@ -14,6 +14,11 @@
 
 ## Individual assessments
 ### 1) Keyword in first paragraph
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 2 | No focus keyword in first paragraph | The focus keyword doesn’t appear in the first paragraph of the copy. |
+| Green | 9 | Focus keyword appears in first paragraph | The focus keyword appears in the first paragraph of the copy. |
+
 ### 2) Keyword length
 ### 3) Keyword density
 ### 4) Keyword contains stopwords
