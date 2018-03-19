@@ -14,6 +14,7 @@
 
 ## Individual assessments
 ### 1) Keyword in first paragraph
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 2 | No focus keyword in first paragraph | The focus keyword doesn’t appear in the first paragraph of the copy. |
@@ -23,10 +24,18 @@
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
+| Red | -50 | kd >3.5 | The keyword density is X which is way over the advised X maximum; the focus keyword was found X times. |
+| Red | -10 | 2.5 < kd ≤ 3.5 | The keyword density is X which is over the advised 2.5% maximum; the focus keyword was found X times. |
+| Red | 4 | 0 < kd ≤ 0.5 | The keyword density is X, which is too low; the focus keyword was found X times. |
+| Red | 9 | 0.5 < kd ≤ 2.5 | The keyword density is X, which is great. the focus keyword was found X times. |
+
+### 3) Keyword density
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
 | Red | -999 | No focus keyword set | No focus keyword was set for this page. |
 | Gray | 0 | Key phrase length > 10 words | The keyphrase is over 10 words, a keyphrase should be shorter. |
 
-### 3) Keyword density
 ### 4) Keyword contains stopwords
 ### 5) Keyword is in meta description
 ### 6) Length of meta description
