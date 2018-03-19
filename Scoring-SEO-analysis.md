@@ -142,6 +142,18 @@
 | Orange (cornerstone: red) | 6 (cornerstone: 3) | Slug too long | The slug for this page is a bit long, consider shortening it. |
 
 ### 17) URL stopwords assessment
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Orange | 5 | URL contains stopwords | The slug for this page contains X stop words, consider removing them. |
+
 ### 18) Previously used keywords
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 1 | Keyword has been used before more than 1 time | You've used this focus keyword X times before, it's probably a good idea to read this post on cornerstone content and improve your keyword strategy. |
+| Red | 6 | Keyword has been used before 1 time | You've used this focus keyword once before, be sure to make very clear which URL on your site is the most important for this keyword. |
+| Red | 9 | Keyword hasn't been used before | You've never used this focus keyword before, very good. |
+
 ### 19) Taxonomy text length (for taxonomy pages)
 
