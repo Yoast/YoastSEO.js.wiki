@@ -103,6 +103,14 @@
 
 
 ### 12) Internal links
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 3 | No internal links | No internal links appear in this page, consider adding some as appropriate. |
+| Orange | 7 | Only no-followed internal links | This page has X internal link(s), all nofollowed. |
+| Green | 8 | There are both followed and no-followed internal links | This page has X nofollowed internal link(s) and X normal internal link(s). |
+| Green | 9 | All internal links are followed | This page has X internal link(s). |
+
 ### 13) Page title keyword assessment
 ### 14) Title width
 ### 15) URL keyword assessment
