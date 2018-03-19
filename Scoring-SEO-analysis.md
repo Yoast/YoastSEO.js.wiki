@@ -124,11 +124,17 @@
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 1 | No title | Please create an SEO title. |
-| Orange (cornerstone: red) | 1 (cornerstone: 3) | Title width < 300 px | The SEO title is too short. Use the space to add keyword variations or create compelling call-to-action copy. |
-| Orange (cornerstone: red) | 1 (cornerstone: 3) | Title width > 600 px | The SEO title is wider than the viewable limit. |
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | Title width < 300 px | The SEO title is too short. Use the space to add keyword variations or create compelling call-to-action copy. |
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | Title width > 600 px | The SEO title is wider than the viewable limit. |
 | Green | 9 | Title width between 400 and 600 px | The SEO title has a nice length. |
 
 ### 15) URL keyword assessment
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | No keyword in URL | The focus keyword does not appear in the URL for this page If you decide to rename the URL be sure to check the old URL 301 redirects to the new one! |
+| Green | 9 | URL contains keyword | The focus keyword appears in the URL for this page. |
+
 ### 16) URL length assessment
 ### 17) URL stopwords assessment
 ### 18) Previously used keywords
