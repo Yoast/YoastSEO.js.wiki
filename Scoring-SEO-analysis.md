@@ -67,7 +67,21 @@
 | Green | 9 | Keyword in more than one subheading | The focus keyword appears only in X (out of X) subheadings in your copy. Try to use it in at least one more subheading. |
 
 ### 8) Competing links
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 2 | There’s a link containing the focus keyword | You're linking to another page with the focus keyword you want this page to rank for. Consider changing that if you truly want this page to rank. |
+
 ### 9) Keyword in image alt attributes
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 3 | No images | No images appear in this page, consider adding some as appropriate. |
+| Orange (corner stone: red) | 6 (corner stone: 3) | There are images with alt attributes that aren't the keyword | The images on this page do not have alt attributes containing the focus keyword. |
+| Orange (corner stone: red) | 6 (corner stone: 3) | There are images with alt attributes; no focus keyword has been set | The images on this page contain alt attributes. |
+| Orange (corner stone: red) | 6 (corner stone: 3) | Images don’t have alt attributes | The images on this page are missing alt attributes. |
+| Green | 9 | Images have alt-text & they contain the focus keyword | The images on this page contain alt attributes with the focus keyword. |
+
 ### 10) Text length
 ### 11) Outbound links
 ### 12) Internal links
