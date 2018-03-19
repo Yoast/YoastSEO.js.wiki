@@ -20,6 +20,12 @@
 | Green | 9 | Focus keyword appears in first paragraph | The focus keyword appears in the first paragraph of the copy. |
 
 ### 2) Keyword length
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | -999 | No focus keyword set | The focus keyword doesn’t appear in the first paragraph of the copy. |
+| Gray | 0 | Key phrase length > 10 words | The keyphrase is over 10 words, a keyphrase should be shorter. |
+
 ### 3) Keyword density
 ### 4) Keyword contains stopwords
 ### 5) Keyword is in meta description
