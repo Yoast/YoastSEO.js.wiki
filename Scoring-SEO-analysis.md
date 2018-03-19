@@ -93,6 +93,15 @@
 | Red | 9 | More than 300 words (cornerstone: 900) | The text contains X words. This is more than or equal to the recommended minimum of 300 words. |
 
 ### 11) Outbound links
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | No links | No outbound links appear in this page, consider adding some as appropriate. |
+| Orange | 7 | All links are no-followed | This page has X outbound link(s), all nofollowed. |
+| Green | 8 | There are both followed and no-followed links | This page has X nofollowed outbound link(s) and X normal outbound link(s). |
+| Green | 8 | All links are followed | This page has X outbound link(s). |
+
+
 ### 12) Internal links
 ### 13) Page title keyword assessment
 ### 14) Title width
