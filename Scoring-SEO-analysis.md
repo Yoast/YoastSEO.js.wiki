@@ -159,5 +159,8 @@
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 1 |  |  |
-| Red | 1 |  |  |
+| Red | -20 | Between 0 and 50 | The text contains X words. This is far below the recommended minimum of X words. Add more content that is relevant for the topic. |
+| Red | -10 | Between 50 and 100 words | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
+| Red | 5 | Between 100 and and 125 words | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
+| Orange | 7 | Between 125 and 150 words | The text contains X words. This is slightly below the recommended minimum of X words. Add a bit more copy. |
+| Green | 9 | More than 150 words | The text contains X words. This is more than or equal to the recommended minimum of X words. |
