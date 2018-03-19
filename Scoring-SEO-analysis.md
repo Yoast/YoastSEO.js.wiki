@@ -136,6 +136,11 @@
 | Green | 9 | URL contains keyword | The focus keyword appears in the URL for this page. |
 
 ### 16) URL length assessment
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | Slug too long | The slug for this page is a bit long, consider shortening it. |
+
 ### 17) URL stopwords assessment
 ### 18) Previously used keywords
 ### 19) Taxonomy text length (for taxonomy pages)
