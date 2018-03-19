@@ -157,3 +157,7 @@
 
 ### 19) Taxonomy text length (for taxonomy pages)
 
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 1 |  |  |
+| Red | 1 |  |  |
