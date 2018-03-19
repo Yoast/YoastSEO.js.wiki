@@ -120,6 +120,14 @@
 | Green | 9 | SEO title contains the focus keyword at beginning | The SEO title contains the focus keyword, at the beginning which is considered to improve rankings. |
 
 ### 14) Title width
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 1 | No title | Please create an SEO title. |
+| Orange (cornerstone: red) | 1 (cornerstone: 3) | Title width < 300 px | The SEO title is too short. Use the space to add keyword variations or create compelling call-to-action copy. |
+| Orange (cornerstone: red) | 1 (cornerstone: 3) | Title width > 600 px | The SEO title is wider than the viewable limit. |
+| Green | 9 | Title width between 400 and 600 px | The SEO title has a nice length. |
+
 ### 15) URL keyword assessment
 ### 16) URL length assessment
 ### 17) URL stopwords assessment
