@@ -13,3 +13,23 @@
 * Round this number.
 
 ## Individual assessments
+### 1) Keyword in first paragraph
+### 2) Keyword length
+### 3) Keyword density
+### 4) Keyword contains stopwords
+### 5) Keyword is in meta description
+### 6) Length of meta description
+### 7) Keyword in subheadings
+### 8) Competing links
+### 9) Keyword in image alt attributes
+### 10) Text length
+### 11) Outbound links
+### 12) Internal links
+### 13) Page title keyword assessment
+### 14) Title width
+### 15) URL keyword assessment
+### 16) URL length assessment
+### 17) URL stopwords assessment
+### 18) Previously used keywords
+### 19) Taxonomy text length (for taxonomy pages)
+
