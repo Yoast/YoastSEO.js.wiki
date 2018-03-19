@@ -59,6 +59,13 @@
 | Green | 9 | Meta description between 120 and 156 | The length of the meta description is sufficient. |
 
 ### 7) Keyword in subheadings
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Orange (corner stone: red) | 6 (corner stone: 3) | No subheading contains keyword | You have not used the focus keyword in any subheading (such as an H2) in your copy. |
+| Green (corner stone: orange) | 9 (corner stone: 6) | Keyword in 1 subheading | The focus keyword appears only in X (out of X) subheadings in your copy. Try to use it in at least one more subheading. |
+| Green | 9 | Keyword in more than one subheading | The focus keyword appears only in X (out of X) subheadings in your copy. Try to use it in at least one more subheading. |
+
 ### 8) Competing links
 ### 9) Keyword in image alt attributes
 ### 10) Text length
