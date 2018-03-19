@@ -87,14 +87,10 @@
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | -20 | Between 0 and 100 words (cornerstone: between 0 and 0) | The text contains X words. This is far below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
-| Red | -10 (cornerstone: -20) | Between 100 and  200 words
-(cornerstone: between 0 and 300) | The text contains X words. This is far below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
-| Red | 3 (cornerstone: -20) | Between 200 and and 250 words
-(cornerstone: between 300 and 400) | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
-| Red | 6 | Between 250 and 300 words
-(cornerstone: between 400 and 900) | The text contains X words. This is slightly below the recommended minimum of 300 words. Add a bit more copy. |
-| Red | 9 | More than 300 words
-(cornerstone: 900) | The text contains X words. This is more than or equal to the recommended minimum of 300 words. |
+| Red | -10 (cornerstone: -20) | Between 100 and  200 words (cornerstone: between 0 and 300) | The text contains X words. This is far below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
+| Red | 3 (cornerstone: -20) | Between 200 and and 250 words (cornerstone: between 300 and 400) | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
+| Red | 6 | Between 250 and 300 words (cornerstone: between 400 and 900) | The text contains X words. This is slightly below the recommended minimum of 300 words. Add a bit more copy. |
+| Red | 9 | More than 300 words (cornerstone: 900) | The text contains X words. This is more than or equal to the recommended minimum of 300 words. |
 
 ### 11) Outbound links
 ### 12) Internal links
