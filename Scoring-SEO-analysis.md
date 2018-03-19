@@ -31,12 +31,16 @@
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -50 | kd >3.5 | The keyword density is X which is way over the advised X maximum; the focus keyword was found X times. |
+| Red | -50 | kd > 3.5 | The keyword density is X which is way over the advised X maximum; the focus keyword was found X times. |
 | Red | -10 | 2.5 < kd ≤ 3.5 | The keyword density is X which is over the advised 2.5% maximum; the focus keyword was found X times. |
 | Red | 4 | 0 < kd ≤ 0.5 | The keyword density is X, which is too low; the focus keyword was found X times. |
 | Red | 9 | 0.5 < kd ≤ 2.5 | The keyword density is X, which is great. the focus keyword was found X times. |
 
 ### 4) Keyword contains stopwords
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Gray | 0 | Number of stopwords > 0 | The focus keyword contains X stop words. This may or may not be wise depending on the circumstances. |
+
 ### 5) Keyword is in meta description
 ### 6) Length of meta description
 ### 7) Keyword in subheadings
