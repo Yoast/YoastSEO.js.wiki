@@ -3,7 +3,7 @@
 |Individual score | Rating |
 |------|------|
 | 0 (if it is not explicitly set as a score) | Feedback (gray) |
-| <4 | Bad (red circle) |
+| ≤4 | Bad (red circle) |
 | 5-7 | OK (orange circle) |
 | 8-10 | Good (Green circle) |
 
