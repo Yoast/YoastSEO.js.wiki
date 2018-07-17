@@ -13,50 +13,51 @@
 * Round this number.
 
 ## Individual assessments
-### 1) Keyword in first paragraph
+### 1) Keyword in first paragraph (IntroductionKeywordAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 2 | No focus keyword in first paragraph | The focus keyword doesn’t appear in the first paragraph of the copy. |
+| Red | 3 | No focus keyword in first paragraph | The focus keyword doesn't appear in the first paragraph of the copy. Make sure the topic is clear immediately. |
 | Green | 9 | Focus keyword appears in first paragraph | The focus keyword appears in the first paragraph of the copy. |
 
-### 2) Keyword length
+### 2) Keyword length (KeyphraseLengthAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -999 | No focus keyword set | No focus keyword was set for this page. |
+| Red | -999 | No focus keyword set | No focus keyword was set for this page. If you do not set a focus keyword, no score can be calculated. |
 | Gray | 0 | Key phrase length > 10 words | The keyphrase is over 10 words, a keyphrase should be shorter. |
 
-### 3) Keyword density
+### 3) Keyword density (KeywordDensityAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -50 | kd > 3.5 | The keyword density is X which is way over the advised X maximum; the focus keyword was found X times. |
-| Red | -10 | 2.5 < kd ≤ 3.5 | The keyword density is X which is over the advised 2.5% maximum; the focus keyword was found X times. |
-| Red | 4 | 0 < kd ≤ 0.5 | The keyword density is X, which is too low; the focus keyword was found X times. |
-| Red | 9 | 0.5 < kd ≤ 2.5 | The keyword density is X, which is great. the focus keyword was found X times. |
+| Red | -50 | kd > 3.5 | The exact-match keyword density is X which is way over the advised 3.5% maximum; the focus keyword was found X times. |
+| Red | -10 | 2.5 < kd ≤ 3.5 | The exact-match keyword density is X which is over the advised 2.5% maximum; the focus keyword was found X times. |
+| Red | 4 | 0 kd | The exact-match keyword density is X, which is too low; the focus keyword was found 0 times. |
+| Red | 4 | 0 < kd ≤ 0.5 | The exact-match keyword density is X, which is too low; the focus keyword was found X times. |
+| Red | 9 | 0.5 < kd ≤ 2.5 | The exact-match keyword density is X, which is great. the focus keyword was found X times. |
 
-### 4) Keyword contains stopwords
+### 4) Keyword contains stopwords (KeywordStopWordsAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Gray | 0 | Number of stopwords > 0 | The focus keyword contains X stop words. This may or may not be wise depending on the circumstances. |
+| Gray | 0 | Number of stopwords > 0 | The focus keyword contains X stop words. This may or may not be wise depending on the circumstances. Learn more about the stop words. |
 
-### 5) Keyword is in meta description
+### 5) Keyword is in meta description (MetaDescriptionKeywordAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 3 | 0 keyword matches | A meta description has been specified, but it does not contain the focus keyword. |
 | Green | 9 | >0 keyword matches | The meta description contains the focus keyword. |
 
-### 6) Length of meta description
+### 6) Length of meta description (MetaDescriptionLengthAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 1 | No meta description | No meta description has been specified. Search engines will display copy from the page instead. |
 | Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≤ 120 characters | The meta description is under X characters long. However, up to X characters are available. |
 | Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≥ 156 characters | The meta description is over X characters. Reducing the length will ensure the entire description will be visible. |
-| Green | 9 | Meta description between 120 and 156 | The length of the meta description is sufficient. |
+| Green | 9 | Meta description between 120 and 156 | The meta description has a nice length. |
 
 ### 7) Keyword in subheadings
 
