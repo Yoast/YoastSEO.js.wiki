@@ -35,7 +35,7 @@
 | Red | -10 | 2.5 < kd ≤ 3.5 | The exact-match keyword density is X which is over the advised 2.5% maximum; the focus keyword was found X times. |
 | Red | 4 | 0 kd | The exact-match keyword density is X, which is too low; the focus keyword was found 0 times. |
 | Red | 4 | 0 < kd ≤ 0.5 | The exact-match keyword density is X, which is too low; the focus keyword was found X times. |
-| Red | 9 | 0.5 < kd ≤ 2.5 | The exact-match keyword density is X, which is great. the focus keyword was found X times. |
+| Green | 9 | 0.5 < kd ≤ 2.5 | The exact-match keyword density is X, which is great. the focus keyword was found X times. |
 
 ### 4) Keyword contains stopwords (KeywordStopWordsAssessment)
 
