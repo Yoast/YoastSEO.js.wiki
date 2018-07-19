@@ -59,21 +59,21 @@
 | Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≥ 156 characters | The meta description is over X characters. Reducing the length will ensure the entire description will be visible. |
 | Green | 9 | Meta description between 120 and 156 | The meta description has a nice length. |
 
-### 7) Keyword in subheadings
+### 7) Keyword in subheadings (SubHeadingsKeywordAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Orange (corner stone: red) | 6 (corner stone: 3) | No subheading contains keyword | You have not used the focus keyword in any subheading (such as an H2) in your copy. |
-| Green (corner stone: orange) | 9 (corner stone: 6) | Keyword in 1 subheading | The focus keyword appears only in X (out of X) subheadings in your copy. Try to use it in at least one more subheading. |
+| Green (corner stone: orange) | 9 (corner stone: 6) | Keyword in 1 subheading | The focus keyword appears only in X (out of X) subheadings in your copy. |
 | Green | 9 | Keyword in more than one subheading | The focus keyword appears only in X (out of X) subheadings in your copy. Try to use it in at least one more subheading. |
 
-### 8) Competing links
+### 8) Competing links (TextCompetingLinksAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 2 | There’s a link containing the focus keyword | You're linking to another page with the focus keyword you want this page to rank for. Consider changing that if you truly want this page to rank. |
 
-### 9) Keyword in image alt attributes
+### 9) Keyword in image alt attributes (TextImagesAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
@@ -83,27 +83,27 @@
 | Orange (corner stone: red) | 6 (corner stone: 3) | Images don’t have alt attributes | The images on this page are missing alt attributes. |
 | Green | 9 | Images have alt-text & they contain the focus keyword | The images on this page contain alt attributes with the focus keyword. |
 
-### 10) Text length
+### 10) Text length (TextLengthAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | -20 | Between 0 and 100 words (cornerstone: between 0 and 0) | The text contains X words. This is far below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
 | Red | -10 (cornerstone: -20) | Between 100 and  200 words (cornerstone: between 0 and 300) | The text contains X words. This is far below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
-| Red | 3 (cornerstone: -20) | Between 200 and and 250 words (cornerstone: between 300 and 400) | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
+| Red | 3 (cornerstone: -20) | Between 200 and and 250 words (cornerstone: between 300 and 400) | The text contains X words. This is below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
 | Red | 6 | Between 250 and 300 words (cornerstone: between 400 and 900) | The text contains X words. This is slightly below the recommended minimum of 300 words. Add a bit more copy. |
 | Red | 9 | More than 300 words (cornerstone: 900) | The text contains X words. This is more than or equal to the recommended minimum of 300 words. |
 
-### 11) Outbound links
+### 11) Outbound links (OutboundLinksAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Orange (cornerstone: red) | 6 (cornerstone: 3) | No links | No outbound links appear in this page, consider adding some as appropriate. |
 | Orange | 7 | All links are no-followed | This page has X outbound link(s), all nofollowed. |
 | Green | 8 | There are both followed and no-followed links | This page has X nofollowed outbound link(s) and X normal outbound link(s). |
-| Green | 8 | All links are followed | This page has X outbound link(s). |
+| Green | 9 | All links are followed | This page has X outbound link(s). |
 
 
-### 12) Internal links
+### 12) Internal links (InternalLinksAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
@@ -112,7 +112,7 @@
 | Green | 8 | There are both followed and no-followed internal links | This page has X nofollowed internal link(s) and X normal internal link(s). |
 | Green | 9 | All internal links are followed | This page has X internal link(s). |
 
-### 13) Page title keyword assessment
+### 13) Page title keyword assessment (TitleKeywordAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
@@ -120,43 +120,43 @@
 | Orange | 6 | SEO title contains the focus keyword (but not at beginning) | The SEO title contains the focus keyword, but it does not appear at the beginning; try and move it to the beginning. |
 | Green | 9 | SEO title contains the focus keyword at beginning | The SEO title contains the focus keyword, at the beginning which is considered to improve rankings. |
 
-### 14) Title width
+### 14) Title width (PageTitleWidthAssesment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 1 | No title | Please create an SEO title. |
+| Red | 3 | Title width > 600 px | The SEO title is wider than the viewable limit. |
 | Orange (cornerstone: red) | 6 (cornerstone: 3) | Title width < 300 px | The SEO title is too short. Use the space to add keyword variations or create compelling call-to-action copy. |
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | Title width > 600 px | The SEO title is wider than the viewable limit. |
 | Green | 9 | Title width between 400 and 600 px | The SEO title has a nice length. |
 
-### 15) URL keyword assessment
+### 15) URL keyword assessment (UrlKeywordAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | No keyword in URL | The focus keyword does not appear in the URL for this page If you decide to rename the URL be sure to check the old URL 301 redirects to the new one! |
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | No keyword in URL | The focus keyword does not appear in the URL for this page. If you decide to rename the URL be sure to check the old URL 301 redirects to the new one! |
 | Green | 9 | URL contains keyword | The focus keyword appears in the URL for this page. |
 
-### 16) URL length assessment
+### 16) URL length assessment (UrlLengthAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Orange (cornerstone: red) | 6 (cornerstone: 3) | Slug too long | The slug for this page is a bit long, consider shortening it. |
 
-### 17) URL stopwords assessment
+### 17) URL stopwords assessment (UrlStopWordsAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Orange | 5 | URL contains stopwords | The slug for this page contains X stop words, consider removing them. |
 
-### 18) Previously used keywords
+### 18) Previously used keywords (PreviouslyUsedKeyword)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 1 | Keyword has been used before more than 1 time | You've used this focus keyword X times before, it's probably a good idea to read this post on cornerstone content and improve your keyword strategy. |
-| Red | 6 | Keyword has been used before 1 time | You've used this focus keyword once before, be sure to make very clear which URL on your site is the most important for this keyword. |
+| Red | 1 | Keyword has been used before more than 1 time | You've used this focus keyword X times before. It’s probably a good idea to read about why you should not use your focus keyword more than once. |
+| Red | 6 | Keyword has been used before 1 time | You've used this focus keyword once before. It’s probably a good idea to read about why you should not use your focus keyword more than once. |
 | Red | 9 | Keyword hasn't been used before | You've never used this focus keyword before, very good. |
 
-### 19) Taxonomy text length (for taxonomy pages)
+### 19) Taxonomy text length (for taxonomy pages) (TaxonomyTextLengthAssessment)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
