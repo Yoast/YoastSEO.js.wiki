@@ -153,8 +153,8 @@
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 1 | Keyword has been used before more than 1 time | You've used this focus keyword X times before. It’s probably a good idea to read about why you should not use your focus keyword more than once. |
-| Red | 6 | Keyword has been used before 1 time | You've used this focus keyword once before. It’s probably a good idea to read about why you should not use your focus keyword more than once. |
-| Red | 9 | Keyword hasn't been used before | You've never used this focus keyword before, very good. |
+| Orange | 6 | Keyword has been used before 1 time | You've used this focus keyword once before. It’s probably a good idea to read about why you should not use your focus keyword more than once. |
+| Green | 9 | Keyword hasn't been used before | You've never used this focus keyword before, very good. |
 
 ### 19) Taxonomy text length (for taxonomy pages) (TaxonomyTextLengthAssessment)
 
