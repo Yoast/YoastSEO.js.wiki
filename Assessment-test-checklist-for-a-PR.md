@@ -12,7 +12,7 @@ For ease of adding this on a PR.
 - [ ] **Gray 0** The keyphrase is over 10 words, a keyphrase should be shorter.
 
 #### KeywordDensityAssessment
-- [ ] **Red -50** The exact-match keyword density is X which is way over the advised 3.5% maximum; the focus keyword was found X times.
+- [ ] **Red -50** The exact-match keyword density is X which is way over the advised 2.5% maximum; the focus keyword was found X times.
 - [ ] **Red -10** The exact-match keyword density is X which is over the advised 2.5% maximum; the focus keyword was found X times.
 - [ ] **Red 4** The exact-match keyword density is X, which is too low; the focus keyword was found 0 times.
 - [ ] **Red 4** The exact-match keyword density is X, which is too low; the focus keyword was found X times.
