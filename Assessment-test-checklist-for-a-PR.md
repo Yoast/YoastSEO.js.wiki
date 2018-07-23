@@ -44,7 +44,7 @@ The scores after the `/` are with cornerstone content enabled.
 #### TextImagesAssessment
 - [ ] **Red 3** No images appear in this page, consider adding some as appropriate.
 - [ ] **Orange 6 / Red 3** The images on this page do not have alt attributes containing the focus keyword.
-- [ ] **Orange 6 / Red 3** The images on this page contain alt attributes.
+- [ ] **Orange 6 / Red 3** `N.B. only without a focus keyword` The images on this page contain alt attributes.
 - [ ] **Orange 6 / Red 3** The images on this page are missing alt attributes.
 - [ ] **Green 9** The images on this page contain alt attributes with the focus keyword.
 
