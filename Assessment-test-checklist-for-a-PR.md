@@ -35,8 +35,8 @@ The scores after the `/` are with cornerstone content enabled.
 #### SubHeadingsKeywordAssessment
 The scores after the `/` are with cornerstone content enabled.
 - [ ] **Orange 6 / Red 3** You have not used the focus keyword in any subheading (such as an H2) in your copy.
-- [ ] **Green 9 / Orange 6** The focus keyword appears only in X (out of X) subheadings in your copy.
-- [ ] **Green 9** The focus keyword appears only in X (out of X) subheadings in your copy. Try to use it in at least one more subheading.
+- [ ] **Green 9 / Orange 6** The focus keyword appears in X (out of X) subheadings in your copy.
+- [ ] **Green 9** The focus keyword appears in X (out of X) subheadings in your copy.
 
 #### TextCompetingLinksAssessment
 - [ ] **Red 2** You're linking to another page with the focus keyword you want this page to rank for. Consider changing that if you truly want this page to rank.
