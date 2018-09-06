@@ -89,6 +89,7 @@ _For now the morphology data can be supplied as an internal `json` file, but it 
 4. In the `SEO assessment` file: Adjust the criteria, boundaries and feedback strings to match the specifications.
 5. In the `spec` file of the `SEO assessment`: Adjust the expected scores and feedback strings.
 6. In the full-text specs: Adjust the expected scores and feedback strings for your assessment.
+7. In the full-text specs runner: Add `researcher` as a second parameter to the call of your SEO research.
 
 
 
