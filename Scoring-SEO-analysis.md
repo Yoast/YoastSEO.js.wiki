@@ -1,3 +1,21 @@
+The SEO analysis is a collection of assessments that check how well a post performs with respect to SEO. Below is a detailed overview of how scores for the readability assessments are calculated, as well as the feedback that each assessment returns.
+
+At the moment, the exact way in which many of the assessments work depends on the language of the user, as well as on which version of the plugin they are using (free or premium). This is because of the continuous development of morphological support, and the fact that some morphology features are currently restricted to the premium version. These differences in language- and version-dependent functionalities are also outlined below.
+
+## How do the assessments work for my language and plugin version?
+
+There are three functionalities that depend on the user's language and/or plugin version:
+
+* **Whether or not function words are filtered out from the keyphrase**. Function words are words that carry little meaning on their own (examples: _my_, _to_, _of_, _very_). They are therefore unimportant to Google, and it makes little sense to consider them in our keyphrase-related assessments. 
+
+* **Whether or not it is possible to add synonyms to the keyphrase**. For example, if a user Premium users can add synonyms of their keyphrase (e.g. keyphrase: bike, synonym: bicycle) which will then be considered in some of the keyphrase-related assessments. 
+
+* **Whether or not morphological forms of the keyphrase are generated**. For example, if a keyphrase contains the word _bike_, all possible forms of the word are generated (_bikes_, _bike's_, _biking_, _biked_...) and considered in the assessments. 
+
+
+
+
+
 ## How are individual bullets assigned?
 
 |Individual score | Rating |
