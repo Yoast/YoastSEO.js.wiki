@@ -76,12 +76,26 @@ Premium users have access to **full morphological support**. This means that in 
 * Round this number.
 
 ## Individual assessments
-### 1) Keyword in first paragraph (IntroductionKeywordAssessment)
+### 1) Keyphrase in introduction
+
+**What it does**: Checks whether words from the keyphrase can be found in the first paragraph of the text.
+
+**Uses synonyms**: yes
+
+**Type of match**: per-word
+
+**Name in code**: IntroductionKeywordAssessment
+
+**Title URL**: https://yoa.st/33e (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33f (link placement is in bold in the feedback strings)
+
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 3 | No focus keyword in first paragraph | The focus keyword doesn't appear in the first paragraph of the copy. Make sure the topic is clear immediately. |
-| Green | 9 | Focus keyword appears in first paragraph | The focus keyword appears in the first paragraph of the copy. |
+| Red | 3 | Not all content words are found in the first paragraph | **Keyphrase in introduction**: Your keyphrase or its synonyms do not appear in the first paragraph. **Make sure the topic is clear immediately**. |
+| Orange | 6 | All content words are found in the first paragraph, but not in the same sentence | **Keyphrase in introduction**: Your keyphrase or its synonyms appear in the first paragraph of the copy, but not within one sentence. **Fix that**! |
+| Green | 9 | All content words from the keyphrase or synonym phrase are within one sentence in the first paragraph | **Keyphrase in introduction**: Well done! |
 
 ### 2) Keyword length (KeyphraseLengthAssessment)
 
