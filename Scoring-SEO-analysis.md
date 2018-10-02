@@ -8,7 +8,7 @@ There are three functionalities that depend on the user's language and/or plugin
 
 * **Whether or not function words are filtered out from the keyphrase**. Function words are words that carry little meaning on their own (examples: 'my', 'to', 'of', 'very'). They are therefore unimportant to Google, and it makes little sense to consider them in our keyphrase-related assessments. 
 
-* **Whether or not it is possible to add synonyms of the keyphrase**. Keyphrase synonyms (e.g. keyphrase: 'bike', synonym: 'bicycle') added by the user are be considered in some of the keyphrase-related assessments. 
+* **Whether or not it is possible to add synonyms of the keyphrase**. Keyphrase synonyms (e.g. keyphrase: 'bike', synonym: 'bicycle') added by the user are considered in some of the keyphrase-related assessments. 
 
 * **Whether or not morphological forms of the keyphrase are generated**. For example, if a keyphrase contains the word 'bike', all possible forms of the word are generated ('bikes', 'bike's', 'biking', 'biked'...) and considered in the assessments. 
 
@@ -16,23 +16,35 @@ The availability of these features depends on which of the three language catego
 
 ### Group 1: All languages
 
-**Free**: For all users, the majority of keyphrase-related assessments are now done using **per-word matching**, instead of **exact matching**. When exact matching is used, the assessments are only concerned with the exact keyphrase. For example, if the keyphrase is "room decorating ideas", an assessment that looks whether the keyphrase has been used in the first sentence of the text will only return a positive result if the exact phrase is found. When per-word matching is used, on the other hand, the result will be positive as long as the words 'room', 'decorating', and 'ideas' are found in the first sentence - but they don't need to appear next to each other and in that exact order.
+**Free**
 
-**Premium**: All Premium users can also add **synonyms** of their keyphrase. Some of the assessments will then not only consider the keyphrase, but also its synonyms. 
+For all users, the majority of keyphrase-related assessments are now done using **per-word matching**, instead of **exact matching**. When exact matching is used, the assessments are only concerned with the exact keyphrase. For example, if the keyphrase is "room decorating ideas", an assessment that looks whether the keyphrase has been used in the first sentence of the text will only return a positive result if the exact phrase is found. When per-word matching is used, on the other hand, the result will be positive as long as the words 'room', 'decorating', and 'ideas' are found in the first sentence - but they don't need to appear next to each other and in that exact order.
+
+**Premium**
+
+All Premium users can also add **synonyms** of their keyphrase. Some of the assessments will then not only consider the keyphrase, but also its synonyms. 
 
 ### Group 2: Languages for which we can filter out function words
 
 A list of those languages can be found [here](https://github.com/Yoast/YoastSEO.js/blob/develop/README.md#supported-languages) - look for the ones with a green tick in the 'function words' cell.
 
-**Free**: In addition to per-word matching, we also filter out **function words** from the keyphrase during the keyword-related assessments. For example, if the keyphrase is "how to decorate a room", we filter out the words 'how', 'to', and 'a', and only leave out the meaningful words 'decorate' and 'room'. This means that if we look, for example, if the keyphrase has been used in the introduction of the text, we are only looking for the words 'decorate' and 'room'. 
+**Free**
 
-**Premium**: In addition to the above, Premium users can add synonyms of their keyphrase.
+In addition to per-word matching, we also filter out **function words** from the keyphrase during the keyword-related assessments. For example, if the keyphrase is "how to decorate a room", we filter out the words 'how', 'to', and 'a', and only leave out the meaningful words 'decorate' and 'room'. This means that if we look, for example, if the keyphrase has been used in the introduction of the text, we are only looking for the words 'decorate' and 'room'. 
+
+**Premium**
+
+In addition to the above, Premium users can add **synonyms** of their keyphrase.
 
 ### Group 3: English language
 
-**Free**: Free users with English as their language have access to the same functionalities as Free users of group 2 (filtering out **function words** and **per-word matching**)
+**Free**
 
-**Premium**: Premium users have access to full morphological support. This means that in addition to all the other functionalities mentioned above, all possible forms of their keyphrase and synonyms are generated and considered in the assessments. For example, if the keyphrase is "room decorating ideas" and the synonym is "apartment decorating ideas" all the possible forms of each word are generated: 'apartments', 'rooms', 'room's', 'decorate', 'decorates', 'decorated', 'idea', etc. These are then taken into account during the keyword-related assessments, after possible function words have been filtered out.
+Free users with English as their language have access to the same functionalities as Free users of group 2 (filtering out **function words** and **per-word matching**)
+
+**Premium**
+
+Premium users have access to **full morphological support**. This means that in addition to all the other functionalities mentioned above, **all possible forms of their keyphrase and synonyms** are generated and considered in the assessments. For example, if the keyphrase is "room decorating ideas" and the synonym is "apartment decorating ideas" all the possible forms of each word are generated: 'apartments', 'rooms', 'room's', 'decorate', 'decorates', 'decorated', 'idea', etc. These are then taken into account during the keyword-related assessments, after possible function words have been filtered out.
 
 ### Summary
 
