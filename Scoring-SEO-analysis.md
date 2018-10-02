@@ -82,8 +82,6 @@ Premium users have access to **full morphological support**. This means that in 
 
 **Uses synonyms**: yes
 
-**Type of match**: per-word
-
 **Name in code**: IntroductionKeywordAssessment
 
 **Title URL**: https://yoa.st/33e (link placement is in bold in the feedback strings)
@@ -97,7 +95,17 @@ Premium users have access to **full morphological support**. This means that in 
 | Orange | 6 | All content words are found in the first paragraph, but not in the same sentence | **Keyphrase in introduction**: Your keyphrase or its synonyms appear in the first paragraph of the copy, but not within one sentence. **Fix that**! |
 | Green | 9 | All content words from the keyphrase or synonym phrase are within one sentence in the first paragraph | **Keyphrase in introduction**: Well done! |
 
-### 2) Keyword length (KeyphraseLengthAssessment)
+### 2) Keyphrase length
+
+**What it does**: Checks whether the number of content words in the keyphrase is within the recommended limit
+
+**Uses synonyms**: no
+
+**Name in code**: KeyphraseLengthAssessment
+
+**Title URL**: https://yoa.st/33i (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33j (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
