@@ -53,8 +53,8 @@ Premium users have access to **full morphological support**. This means that in 
 | Free    | Per-word matching    | Per-word matching, filtering out function words | Per-word matching, filtering out function words                      |
 | Premium | The above + synonyms | The above + synonyms                            | The above + synonyms + morphological forms of keyphrase and synonyms |
 
-
-
+### Important
+Per-word matching, filtering out of function words and morphological forms of keyphrase and synonyms **can be suppressed by using double quotations marks around the keyphrase or around a synonym. E.g., `"SEO analysis"`.
 
 
 
