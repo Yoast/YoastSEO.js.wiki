@@ -1,6 +1,7 @@
 **Watch out: this content is outdated. Refer to the up-to-date pages on [Scoring readability analysis](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-readability-analysis) and [Scoring SEO analysis](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis)**
 
 ==============
+
 For ease of adding this on a PR.
 
 ```
