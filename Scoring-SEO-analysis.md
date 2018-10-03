@@ -54,7 +54,7 @@ Premium users have access to **full morphological support**. This means that in 
 | Premium | The above + synonyms | The above + synonyms                            | The above + synonyms + morphological forms of keyphrase and synonyms |
 
 ### Important
-Per-word matching, filtering out of function words and morphological forms of keyphrase and synonyms **can be suppressed by using double quotations marks around the keyphrase or around a synonym. E.g., `"SEO analysis"`.
+Per-word matching, filtering out of function words and morphological forms of keyphrase and synonyms **can be suppressed** by using double quotations marks around the keyphrase or around a synonym. E.g., `"SEO analysis"`.
 
 
 
