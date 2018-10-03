@@ -1,6 +1,6 @@
-The SEO analysis is a collection of assessments that check how well a post performs with respect to SEO. Below is a detailed overview of how scores for the readability assessments are calculated, as well as the feedback that each assessment returns.
+The SEO analysis is a collection of assessments that check how well a text performs with respect to SEO. Below is a detailed overview of how scores for the SEO assessments are calculated, as well as the feedback that each assessment returns.
 
-At the moment, the exact way in which the assessments relating to **keyphrase use** work depends on the language of the user, as well as on which version of the plugin they are using (Free or Premium). This is because of the continuous development of morphological support, and the fact that some morphology features are currently restricted to the premium version. These differences in language- and version-dependent functionalities are also outlined below.
+At the moment, the exact way in which the assessments relating to **keyphrase use** work depends on the language of the user, as well as on which version of the plugin they are using (Free or Premium). This is because of the continuous development of morphological support, and the fact that morphology features are currently restricted to the premium version. These differences in language- and version-dependent functionalities are also outlined below.
 
 ## How are keyphrase-related assessments affected by language and plugin version?
 
@@ -44,7 +44,7 @@ Free users with English as their language have access to the same functionalitie
 
 **Premium**
 
-Premium users have access to **full morphological support**. This means that in addition to all the other functionalities mentioned above, **all possible forms of their keyphrase and synonyms** are generated and considered in the assessments. For example, if the keyphrase is "room decorating ideas" and the synonym is "apartment decorating ideas" all the possible forms of each word are generated: 'apartments', 'rooms', 'room's', 'decorate', 'decorates', 'decorated', 'idea', etc. These are then taken into account during the keyword-related assessments, after possible function words have been filtered out.
+Premium users have access to **full morphological support**. This means that in addition to all other functionalities mentioned above, **all possible forms of their keyphrase and all possible forms of their synonyms** are generated. It depends on the assessment whether synonym forms will be taken into consideration or not (see per-assessment specifications below). For example, if the keyphrase is "room decorating ideas" and the synonym is "apartment decorating ideas" all the possible forms of each word are generated: 'apartments', 'rooms', 'room's', 'decorate', 'decorates', 'decorated', 'idea', etc. These are then taken into account during the keyword-related assessments, after possible function words have been filtered out.
 
 ### Summary
 
