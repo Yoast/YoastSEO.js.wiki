@@ -431,6 +431,8 @@ The feedback is returned only if a competing link is found.
 |------|------|---------|-------------|
 | Orange (cornerstone: red) | 6 (cornerstone: 3) | Slug too long | **Slug too long**: The slug for this page is a bit long. **Shorten it**! |
 
+Feedback is only returned if a slug is too long. In case of normal length no feedback is provided.
+
 
 
 ### 16) URL stopwords assessment
