@@ -202,15 +202,52 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 
 
-### 9) Keyword in image alt attributes (TextImagesAssessment)
+### 7) Keyword in image alt attributes
+
+**What it does**: Checks if there are keyphrase or synonyms in the alt attributes of images.
+
+**Uses synonyms**: yes
+
+**Name in code**: TextImagesAssessment
+
+**Title URL**: https://yoa.st/33c (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33d (link placement is in bold in the feedback strings)
+
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 3 | No images | No images appear in this page, consider adding some as appropriate. |
-| Orange (corner stone: red) | 6 (corner stone: 3) | There are images with alt attributes that aren't the keyword | The images on this page do not have alt attributes containing the focus keyword. |
-| Orange (corner stone: red) | 6 (corner stone: 3) | There are images with alt attributes; no focus keyword has been set | The images on this page contain alt attributes. |
-| Orange (corner stone: red) | 6 (corner stone: 3) | Images don’t have alt attributes | The images on this page are missing alt attributes. |
-| Green | 9 | Images have alt-text & they contain the focus keyword | The images on this page contain alt attributes with the focus keyword. |
+| Red | 3 | No images | **Image alt attributes**: No images appear on this page. **Add some**! |
+| Orange | 6 | No images with keyphrase/synonyms in alt-tags | **Image alt attributes**: Images on this page do not have alt attributes with words from your keyphrase. **Fix that**! |
+| Green | 9 | Some images have alt-tags with the focus keyword | **Image alt attributes**: Some images on this page contain alt attributes with words from your keyphrase! Good job! |
+
+
+
+### 8) Page title keyword assessment
+
+**What it does**: Checks if the keyphrase is used in the page title.
+
+**Uses synonyms**: no
+
+**Name in code**: TitleKeywordAssessment
+
+**Title URL**: https://yoa.st/33g (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33h (link placement is in bold in the feedback strings)
+
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 2 | No keyword matches in the SEO title | **Keyphrase in title**: Not all the words from your keyphrase 'your_keyphrase_here' appear in the SEO title. **Try to write the exact match of your keyphrase in the SEO title**. |
+| Orange | 6 | SEO title contains the focus keyword (but not at beginning) | **Keyphrase in title**: The exact match of the focus keyphrase appears in the  SEO title, but not at the beginning. **Try move it to the beginning**. |
+| Orange | 6 | SEO title does not contain an exact match | **Keyphrase in title**: Does not contain the exact match. **Try to write the exact match of your keyphrase in the SEO title**. |
+| Green | 9 | SEO title contains the exact match of the focus keyword at beginning | **Keyphrase in title**: The exact match of the focus keyphrase appears at the beginning of the SEO title. Good job! |
+
+							
+ 							
+						
+							
+
 
 ### 10) Text length (TextLengthAssessment)
 
@@ -241,13 +278,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Green | 8 | There are both followed and no-followed internal links | This page has X nofollowed internal link(s) and X normal internal link(s). |
 | Green | 9 | All internal links are followed | This page has X internal link(s). |
 
-### 13) Page title keyword assessment (TitleKeywordAssessment)
 
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | 2 | No keyword matches in the SEO title | The focus keyword X does not appear in the SEO title. |
-| Orange | 6 | SEO title contains the focus keyword (but not at beginning) | The SEO title contains the focus keyword, but it does not appear at the beginning; try and move it to the beginning. |
-| Green | 9 | SEO title contains the focus keyword at beginning | The SEO title contains the focus keyword, at the beginning which is considered to improve rankings. |
 
 ### 14) Title width (PageTitleWidthAssesment)
 
