@@ -184,11 +184,23 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 
 
-### 8) Competing links (TextCompetingLinksAssessment)
+### 6) Competing links
+
+**What it does**: Checks if there are links in the text, whose link text
+
+**Uses synonyms**: yes
+
+**Name in code**: TextCompetingLinksAssessment
+
+**Title URL**: https://yoa.st/34l (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/34m (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 2 | There’s a link containing the focus keyword | You're linking to another page with the focus keyword you want this page to rank for. Consider changing that if you truly want this page to rank. |
+| Red | 2 | There’s a link containing keyphrase or synonym | **Link focus keyphrase**: You're linking to another page with the words you want this page to rank for. **Don't do that**!  |
+
+
 
 ### 9) Keyword in image alt attributes (TextImagesAssessment)
 
