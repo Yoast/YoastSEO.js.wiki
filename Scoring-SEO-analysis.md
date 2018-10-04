@@ -107,6 +107,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Uses synonyms**: yes
 
+**When applies**: If there is a text and a keyword.
+
 **Name in code**: IntroductionKeywordAssessment
 
 **Title URL**: https://yoa.st/33e (link placement is in bold in the feedback strings)
@@ -128,6 +130,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Uses synonyms**: no
 
+**When applies**: Always.
+
 **Name in code**: KeyphraseLengthAssessment
 
 **Title URL**: https://yoa.st/33i (link placement is in bold in the feedback strings)
@@ -148,6 +152,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 **What it does**: Checks whether the (content) words from the keyphrase are used in the text and whether they are used often enough (but not too often). For a match to be found, all content words should occur in one sentence. Multiple occurrences of all content words within one sentence are considered multiple matches.
 
 **Uses synonyms**: no
+
+**When applies**: If there is a text of at least 100 words and a keyword.
 
 **Name in code**: KeywordDensityAssessment
 
@@ -171,6 +177,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Uses synonyms**: yes
 
+**When applies**: If there is a meta description and a keyword.
+
 **Name in code**: MetaDescriptionKeywordAssessment
 
 **Title URL**: https://yoa.st/33k (link placement is in bold in the feedback strings)
@@ -185,14 +193,13 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Green | 9 | 1-2 within-sentence matches | **Keyphrase in meta description**: Focus keyphrase or synonym appear in metadescription. Well done! |
 
 
-
-
-
 ### 5) Keyword in subheadings
 
 **What it does**: Checks whether the subheadings reflect the topic of the copy (based on keyphrase or synonyms). A subheading is considered to reflect the topic if > half of (content) words from the keyphrase are used in it.
 
 **Uses synonyms**: yes
+
+**When applies**: If there is is a text with at least one subheading and a keyword.
 
 **Name in code**: SubHeadingsKeywordAssessment
 
@@ -215,6 +222,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Uses synonyms**: yes
 
+**When applies**: If there is a text and a keyword.
+
 **Name in code**: TextCompetingLinksAssessment
 
 **Title URL**: https://yoa.st/34l (link placement is in bold in the feedback strings)
@@ -232,6 +241,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 **What it does**: Checks if there are keyphrase or synonyms in the alt attributes of images.
 
 **Uses synonyms**: yes
+
+**When applies**: If there is a text.
 
 **Name in code**: TextImagesAssessment
 
@@ -253,6 +264,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 **What it does**: Checks if the keyphrase is used in the page title.
 
 **Uses synonyms**: no
+
+**When applies**: If there is a title and a keyword.
 
 **Name in code**: TitleKeywordAssessment
 
@@ -276,6 +289,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Uses synonyms**: no
 
+**When applies**: If there is a URL and a keyword.
+
 **Name in code**: UrlKeywordAssessment
 
 **Title URL**: https://yoa.st/33o (link placement is in bold in the feedback strings)
@@ -295,6 +310,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 **What it does**: Checks if the words from the keyphrase were previously used in a keyphrase for a different post.
 
 **Uses synonyms**: no
+
+**When applies**: Always.
 
 **Name in code**: PreviouslyUsedKeyword
 
@@ -317,6 +334,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **What it does**: Checks if the text is long enough.
 
+**When applies**: Always.
+
 **Name in code**: TextLengthAssessment
 
 **Title URL**: https://yoa.st/34n (link placement is in bold in the feedback strings)
@@ -337,6 +356,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **What it does**: Checks if outbound links are present and followed.
 
+**When applies**: If there is a text.
+
 **Name in code**: OutboundLinksAssessment
 
 **Title URL**: https://yoa.st/34f (link placement is in bold in the feedback strings)
@@ -356,6 +377,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **What it does**: Checks if internal links are present and followed.
 
+**When applies**: If there is a text.
+
 **Name in code**: InternalLinksAssessment
 
 **Title URL**: https://yoa.st/33z (link placement is in bold in the feedback strings)
@@ -373,6 +396,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 ### 14) Title width
 
 **What it does**: Checks if the title has a good length.
+
+**When applies**: Always.
 
 **Name in code**: PageTitleWidthAssesment
 
@@ -392,6 +417,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **What it does**: Checks if the URL has a good length.
 
+**When applies**: If there is a URL.
+
 **Name in code**: UrlLengthAssessment
 
 **Title URL**: https://yoa.st/35b (link placement is in bold in the feedback strings)
@@ -408,6 +435,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **What it does**: Checks if stop words are used in the URL.
 
+**When applies**: Always.
+
 **Name in code**: UrlStopWordsAssessment
 
 **Title URL**: https://yoa.st/34p (link placement is in bold in the feedback strings)
@@ -421,6 +450,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 ### 17) Length of meta description
 
 **What it does**: Checks if the metadescription has a good length.
+
+**When applies**: Always.
 
 **Name in code**: MetaDescriptionLengthAssessment
 
@@ -439,6 +470,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 ### 18) Taxonomy text length (for taxonomy pages) ()
 
 **What it does**: Checks if the taxonomy page has a good length.
+
+**When applies**: Always.
 
 **Name in code**: TaxonomyTextLengthAssessment
 
