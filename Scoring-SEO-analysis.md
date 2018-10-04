@@ -95,6 +95,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Orange | 6 | All content words are found in the first paragraph, but not in the same sentence | **Keyphrase in introduction**: Your keyphrase or its synonyms appear in the first paragraph of the copy, but not within one sentence. **Fix that**! |
 | Green | 9 | All content words from the keyphrase or synonym phrase are within one sentence in the first paragraph | **Keyphrase in introduction**: Well done! |
 
+
+
 ### 2) Keyphrase length
 
 **What it does**: Checks whether the number of ( content ) words in the keyphrase is within the recommended limit. For languages with function word support only content words are considered. For languages without function word support all words are considered.
@@ -116,7 +118,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 
 
-### 3) Keyword density (KeywordDensityAssessment)
+### 3) Keyword density
 
 **What it does**: Checks whether the (content) words from the keyphrase are used in the text and whether they are used often enough (but not too often). For a match to be found, all content words should occur in one sentence. Multiple occurrences of all content words within one sentence are considered multiple matches.
 
@@ -136,35 +138,51 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Red | 4 | 0 < kd ≤ 0.5 | **Keyphrase density**: X. This is too low; the focus keyphrase was found X times. **Focus on your keyphrase**! |
 | Green | 9 | 0.5 < kd ≤ 2.5 | **Keyphrase density**: X. This is great! |
 
-### 4) Keyword contains stopwords (KeywordStopWordsAssessment)
+
+
+### 4) Keyword is in meta description
+
+**What it does**: Checks whether the (content) words from the keyphrase are used in the metadescription.
+
+**Uses synonyms**: yes
+
+**Name in code**: MetaDescriptionKeywordAssessment
+
+**Title URL**: https://yoa.st/33k (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33l (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Gray | 0 | Number of stopwords > 0 | The focus keyword contains X stop words. This may or may not be wise depending on the circumstances. Learn more about the stop words. |
+| Red | 3 | 0 keyword matches | **Keyprhase in meta description**: The metadescription has been specified, but it does not contain the focus keyphrase. **Fix that**! |
+| Red | 3 | >2 within-sentence matches | **Keyphrase in meta description**: The meta description contains the focus keyword __ times, which is over the advised maximum of 2 times. **Limit that**! |
+| Orange | 6 | not all words are within metadescription | **Keyphrase in meta description**: All words of focus keyphrase or synonym appear in the metadescription, but not within one sentence. **Try to use them in one sentence**. |
+| Green | 9 | 1-2 within-sentence matches | **Keyphrase in meta description**: Focus keyphrase or synonym appear in metadescription. Well done! |
 
-### 5) Keyword is in meta description (MetaDescriptionKeywordAssessment)
+
+
+
+
+### 5) Keyword in subheadings
+
+**What it does**: Checks whether the subheadings reflect the topic of the copy (based on keyphrase or synonyms). A subheading is considered to reflect the topic if > half of (content) words from the keyphrase are used in it.
+
+**Uses synonyms**: yes
+
+**Name in code**: SubHeadingsKeywordAssessment
+
+**Title URL**: https://yoa.st/33m (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33n (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 3 | 0 keyword matches | A meta description has been specified, but it does not contain the focus keyword. |
-| Green | 9 | >0 keyword matches | The meta description contains the focus keyword. |
+| Red | 3 | <30% of subheadings reflect the topic | **Keyphrase in subheading**: **Use more keywords or synonyms in your subheadings**! |
+| Red | 3 | >75% of subheadings reflect the topic | **Keyphrase in subheading**: More than 75% of your subheadings reflect the topic of your copy. That's too much. **Don't over-optimize**! |
+| Green | 9 | the only subheading reflects the topic | **Keyphrase in subheading**: Your subheading reflects the topic of your copy. Good job! |
+| Green | 9 | 30-75% subheadings reflect the topic | **Keyphrase in subheading**: __ % of your subheadings reflect the topic of your copy. Good job! |
 
-### 6) Length of meta description (MetaDescriptionLengthAssessment)
 
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | 1 | No meta description | No meta description has been specified. Search engines will display copy from the page instead. |
-| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≤ 120 characters | The meta description is under X characters long. However, up to X characters are available. |
-| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≥ 156 characters | The meta description is over X characters. Reducing the length will ensure the entire description will be visible. |
-| Green | 9 | Meta description between 120 and 156 | The meta description has a nice length. |
-
-### 7) Keyword in subheadings (SubHeadingsKeywordAssessment)
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange (corner stone: red) | 6 (corner stone: 3) | No subheading contains keyword | You have not used the focus keyword in any subheading (such as an H2) in your copy. |
-| Green (corner stone: orange) | 9 (corner stone: 6) | Keyword in 1 subheading | The focus keyword appears in X (out of X) subheadings in your copy. |
-| Green | 9 | Keyword in more than one subheading | The focus keyword appears in X (out of X) subheadings in your copy. |
 
 ### 8) Competing links (TextCompetingLinksAssessment)
 
@@ -264,3 +282,12 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Red | 5 | Between 100 and and 125 words | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
 | Orange | 7 | Between 125 and 150 words | The text contains X words. This is slightly below the recommended minimum of X words. Add a bit more copy. |
 | Green | 9 | More than 150 words | The text contains X words. This is more than or equal to the recommended minimum of X words. |
+
+### 6) Length of meta description (MetaDescriptionLengthAssessment)
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 1 | No meta description | No meta description has been specified. Search engines will display copy from the page instead. |
+| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≤ 120 characters | The meta description is under X characters long. However, up to X characters are available. |
+| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≥ 156 characters | The meta description is over X characters. Reducing the length will ensure the entire description will be visible. |
+| Green | 9 | Meta description between 120 and 156 | The meta description has a nice length. |
