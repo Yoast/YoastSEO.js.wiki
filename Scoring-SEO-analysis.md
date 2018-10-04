@@ -2,6 +2,13 @@ The SEO analysis is a collection of assessments that check how well a text perfo
 
 At the moment, the exact way in which the assessments relating to **keyphrase use** work depends on the language of the user, as well as on which version of the plugin they are using (Free or Premium). This is because of the continuous development of morphological support, and the fact that morphology features are currently restricted to the premium version. These differences in language- and version-dependent functionalities are also outlined below.
 
+## Overview
+Use the links below to quickly jump to the relevant information
+* [How are keyphrase-related assessments affected by language and plugin version?](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#how-are-keyphrase-related-assessments-affected-by-language-and-plugin-version)
+* [How are individual bullets assigned?](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#how-are-individual-bullets-assigned)
+* [Keyphrase-based assessments](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#keyphrase-based-seo-assessments)
+  * [Keyphrase in introduction](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#1-keyphrase-in-introduction)
+
 ## How are keyphrase-related assessments affected by language and plugin version?
 
 There are three functionalities that depend on the user's language and/or plugin version:
