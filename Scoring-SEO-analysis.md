@@ -256,7 +256,7 @@ The feedback is returned only if a competing link is found.
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 3 | No images | **Image alt attributes**: No images appear on this page. **Add some**! |
-| Orange | 6 | No images with keyphrase/synonyms in alt-tags | **Image alt attributes**: Images on this page do not have alt attributes with words from your keyphrase. **Fix that**! |
+| Orange (in cornerstone: Red) | 6 (in cornerstone: 3) | No images with keyphrase/synonyms in alt-tags | **Image alt attributes**: Images on this page do not have alt attributes with words from your keyphrase. **Fix that**! |
 | Green | 9 | Some images have alt-tags with the focus keyword | **Image alt attributes**: Some images on this page contain alt attributes with words from your keyphrase! Good job! |
 
 
