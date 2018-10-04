@@ -451,6 +451,8 @@ Feedback is only returned if a slug is too long. In case of normal length no fee
 |------|------|---------|-------------|
 | Orange | 5 | URL contains stopwords | **Slug stopwords**: The slug for this page contains X stop words. **Remove them**! |
 
+Feedback is only returned if there are stop words in the slug. Otherwise no feedback is provided.
+
 ### 17) Length of meta description
 
 **What it does**: Checks if the metadescription has a good length.
