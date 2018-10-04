@@ -234,6 +234,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 |------|------|---------|-------------|
 | Red | 2 | There’s a link containing keyphrase or synonym | **Link focus keyphrase**: You're linking to another page with the words you want this page to rank for. **Don't do that**!  |
 
+The feedback is returned only if a conflicting link is found.
+
 
 
 ### 7) Keyword in image alt attributes
