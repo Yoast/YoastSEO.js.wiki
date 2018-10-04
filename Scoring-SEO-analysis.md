@@ -259,7 +259,6 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| For short keyphrases (1-2 content words) |------|---------|-------------|
 | Orange | 6 | Not all content words are in URL | **Keyphrase in slug**: (Part of) your keyphrase does not appear in the slug. **Change that**! |
 | Green | 9 | For short keyphrases (1-2 content words): All content words are in URL | **Keyphrase in slug**: Great work! |
 | Green | 9 | For longer keyphrases (>2 content words): All content words are in URL | **Keyphrase in slug**: More than half of your keyphrase appears in the slug. That's great! |								
