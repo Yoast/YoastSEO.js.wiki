@@ -301,7 +301,7 @@ The feedback is returned only if a competing link is found.
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Orange | 6 | Not all content words are in URL | **Keyphrase in slug**: (Part of) your keyphrase does not appear in the slug. **Change that**! |
+| Orange (in cornerstone: Red) | 6 (in cornerstone: 3) | Not all content words are in URL | **Keyphrase in slug**: (Part of) your keyphrase does not appear in the slug. **Change that**! |
 | Green | 9 | For short keyphrases (1-2 content words): All content words are in URL | **Keyphrase in slug**: Great work! |
 | Green | 9 | For longer keyphrases (>2 content words): All content words are in URL | **Keyphrase in slug**: More than half of your keyphrase appears in the slug. That's great! |								
 							
