@@ -288,76 +288,143 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 
 
-### 10) Text length (TextLengthAssessment)
+### 11) Text length
+
+**What it does**: Checks if the text is long enough.
+
+**Name in code**: TextLengthAssessment
+
+**Title URL**: https://yoa.st/34n (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/34o (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -20 | Between 0 and 100 words (cornerstone: between 0 and 0) | The text contains X words. This is far below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
-| Red | -10 (cornerstone: -20) | Between 100 and  200 words (cornerstone: between 0 and 300) | The text contains X words. This is far below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
-| Red | 3 (cornerstone: -20) | Between 200 and and 250 words (cornerstone: between 300 and 400) | The text contains X words. This is below the recommended minimum of 300 words. Add more content that is relevant for the topic. |
-| Orange | 6 | Between 250 and 300 words (cornerstone: between 400 and 900) | The text contains X words. This is slightly below the recommended minimum of 300 words. Add a bit more copy. |
-| Green | 9 | More than 300 words (cornerstone: 900) | The text contains X words. This is more than or equal to the recommended minimum of 300 words. |
-
-### 11) Outbound links (OutboundLinksAssessment)
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | No links | No outbound links appear in this page, consider adding some as appropriate. |
-| Orange | 7 | All links are no-followed | This page has X outbound link(s), all nofollowed. |
-| Green | 8 | There are both followed and no-followed links | This page has X nofollowed outbound link(s) and X normal outbound link(s). |
-| Green | 9 | All links are followed | This page has X outbound link(s). |
-
-
-### 12) Internal links (InternalLinksAssessment)
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | 3 | No internal links | No internal links appear in this page, consider adding some as appropriate. |
-| Orange | 7 | Only no-followed internal links | This page has X internal link(s), all nofollowed. |
-| Green | 8 | There are both followed and no-followed internal links | This page has X nofollowed internal link(s) and X normal internal link(s). |
-| Green | 9 | All internal links are followed | This page has X internal link(s). |
+| Red | -20 | Between 0 and 100 words (cornerstone: between 0 and 0) | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
+| Red | -10 (cornerstone: -20) | Between 100 and  200 words (cornerstone: between 0 and 300) | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
+| Red | 3 (cornerstone: -20) | Between 200 and and 250 words (cornerstone: between 300 and 400) | **Text length**: the text contains X words. This is below the recommended minimum of 300 words. **Add more content**. |
+| Orange | 6 | Between 250 and 300 words (cornerstone: between 400 and 900) | **Text length**: the text contains X words. This is slightly below the recommended minimum of 300 words. **Add a bit more copy**. |
+| Green | 9 | More than 300 words (cornerstone: 900) | **Text length**: the text contains X words. Good job! |
 
 
 
-### 14) Title width (PageTitleWidthAssesment)
+### 12) Outbound links
+
+**What it does**: Checks if outbound links are present and followed.
+
+**Name in code**: OutboundLinksAssessment
+
+**Title URL**: https://yoa.st/34f (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/34g (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 1 | No title | Please create an SEO title. |
-| Red | 3 | Title width > 600 px | The SEO title is wider than the viewable limit. |
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | Title width < 300 px | The SEO title is too short. Use the space to add keyword variations or create compelling call-to-action copy. |
-| Green | 9 | Title width between 400 and 600 px | The SEO title has a nice length. |
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | No links | **Outbound links**: No outbound links appear in this page. **Add some**! |
+| Orange | 7 | All links are no-followed | **Outbound links**: All outbound links on this page are nofollowed. **Add some normal links**. |
+| Green | 8 | There are both followed and no-followed links | **Outbound links**: There are both nofollowed and normal outbound links on this page. Good job! |
+| Green | 9 | All links are followed | **Outbound links**: Good job! |
 
 
 
-### 16) URL length assessment (UrlLengthAssessment)
+### 13) Internal links
 
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | Slug too long | The slug for this page is a bit long, consider shortening it. |
+**What it does**: Checks if internal links are present and followed.
 
-### 17) URL stopwords assessment (UrlStopWordsAssessment)
+**Name in code**: InternalLinksAssessment
 
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange | 5 | URL contains stopwords | The slug for this page contains X stop words, consider removing them. |
+**Title URL**: https://yoa.st/33z (link placement is in bold in the feedback strings)
 
-
-### 19) Taxonomy text length (for taxonomy pages) (TaxonomyTextLengthAssessment)
+**Call to action URL**: https://yoa.st/34a (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -20 | Between 0 and 50 | The text contains X words. This is far below the recommended minimum of X words. Add more content that is relevant for the topic. |
-| Red | -10 | Between 50 and 100 words | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
-| Red | 5 | Between 100 and and 125 words | The text contains X words. This is below the recommended minimum of X words. Add more content that is relevant for the topic. |
-| Orange | 7 | Between 125 and 150 words | The text contains X words. This is slightly below the recommended minimum of X words. Add a bit more copy. |
-| Green | 9 | More than 150 words | The text contains X words. This is more than or equal to the recommended minimum of X words. |
+| Red | 3 | No internal links | **Internal links**: No internal links appear in this page, **make sure to add some**! |
+| Orange | 7 | Only no-followed internal links | **Internal links**: The internal links in this page are all nofollowed. **Add some good internal links**. |
+| Green | 8 | There are both followed and no-followed internal links | **Internal links**: There are both nofollowed and normal internal links on this page. Good job! |
+| Green | 9 | All internal links are followed | **Internal links**: You have enough internal links. Good job! |
 
-### 6) Length of meta description (MetaDescriptionLengthAssessment)
+
+### 14) Title width
+
+**What it does**: Checks if the title has a good length.
+
+**Name in code**: PageTitleWidthAssesment
+
+**Title URL**: https://yoa.st/34h (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/34i (link placement is in bold in the feedback strings)
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 1 | No meta description | No meta description has been specified. Search engines will display copy from the page instead. |
-| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≤ 120 characters | The meta description is under X characters long. However, up to X characters are available. |
-| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≥ 156 characters | The meta description is over X characters. Reducing the length will ensure the entire description will be visible. |
-| Green | 9 | Meta description between 120 and 156 | The meta description has a nice length. |
+| Red | 1 | No title | **SEO title width**: Please create an SEO title. |
+| Red | 3 | Title width > 600 px | **SEO title width**: The SEO title wider than the viewable limit. **Try to make it shorter**. |
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | Title width < 300 px | **SEO title width**: The SEO title is too short. **Use the space to add keyword variations or create compelling call-to-action copy**. |
+| Green | 9 | Title width between 400 and 600 px | **SEO title width**: Good job! |
+
+
+### 15) URL length assessment
+
+**What it does**: Checks if the URL has a good length.
+
+**Name in code**: UrlLengthAssessment
+
+**Title URL**: https://yoa.st/35b (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/35c (link placement is in bold in the feedback strings)
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Orange (cornerstone: red) | 6 (cornerstone: 3) | Slug too long | **Slug too long**: The slug for this page is a bit long. **Shorten it**! |
+
+
+
+### 16) URL stopwords assessment
+
+**What it does**: Checks if stop words are used in the URL.
+
+**Name in code**: UrlStopWordsAssessment
+
+**Title URL**: https://yoa.st/34p (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/34q (link placement is in bold in the feedback strings)
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Orange | 5 | URL contains stopwords | **Slug stopwords**: The slug for this page contains X stop words. **Remove them**! |
+
+### 17) Length of meta description
+
+**What it does**: Checks if the metadescription has a good length.
+
+**Name in code**: MetaDescriptionLengthAssessment
+
+**Title URL**: https://yoa.st/34d (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/34e (link placement is in bold in the feedback strings)
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 1 | No meta description | **Meta description length**: No meta description has been specified. Search engines will display copy from the page instead. **Make sure to write one**! |
+| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≤ 120 characters | **Meta description length**: The meta description is too short (under X characters). Up to X characters are available. **Use the space**! |
+| Orange (corner stone: red) | 6 (corner stone: 3) | Meta description ≥ 156 characters | **Meta description length**: The meta description is over X characters. **To ensure the entire description will be visible, you should reduce the length**! |
+| Green | 9 | Meta description between 120 and 156 | **Meta description length**: Well done! |
+
+
+### 18) Taxonomy text length (for taxonomy pages) ()
+
+**What it does**: Checks if the taxonomy page has a good length.
+
+**Name in code**: TaxonomyTextLengthAssessment
+
+**Title URL**: https://yoa.st/34j (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/34k (link placement is in bold in the feedback strings)
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | -20 | Between 0 and 50 | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
+| Red | -10 | Between 50 and 100 words | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
+| Red | 5 | Between 100 and and 125 words | **Text length**: the text contains X words. This is below the recommended minimum of 300 words. **Add more content**. |
+| Orange | 7 | Between 125 and 150 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 300 words. **Add a bit more copy**. |
+| Green | 9 | More than 150 words | **Text length**: the text contains X words. Good job! |
