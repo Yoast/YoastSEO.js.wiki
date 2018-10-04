@@ -97,7 +97,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 ### 2) Keyphrase length
 
-**What it does**: Checks whether the number of content words in the keyphrase is within the recommended limit
+**What it does**: Checks whether the number of ( content ) words in the keyphrase is within the recommended limit. For languages with function word support only content words are considered. For languages without function word support all words are considered.
 
 **Uses synonyms**: no
 
@@ -109,18 +109,32 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -999 | No focus keyword set | No focus keyword was set for this page. If you do not set a focus keyword, no score can be calculated. |
-| Gray | 0 | Key phrase length > 10 words | The keyphrase is over 10 words, a keyphrase should be shorter. |
+| Red | -999 | No focus keyword set | **Keyphrase length**: No focus keyphrase was set for this page. **Set a focus keyphrase in order to calculate your SEO score**. |
+| Red | 3 | Key phrase length > 8 words | **Keyphrase length**: The keyphrase is x words long. That's way more than the recommended maximum of 4 words. **Make it shorter**! |
+| Orange | 6 | Key phrase length between 5-8 words | **Keyphrase length**: The keyphrase is x words long. That's more than the recommended maximum of 4 words. **Make it shorter**! |
+| Green | 9 | Key phrase length between 1-4 words | **Keyphrase length**: Good job! |
+
+
 
 ### 3) Keyword density (KeywordDensityAssessment)
 
+**What it does**: Checks whether the (content) words from the keyphrase are used in the text and whether they are used often enough (but not too often). For a match to be found, all content words should occur in one sentence. Multiple occurrences of all content words within one sentence are considered multiple matches.
+
+**Uses synonyms**: no
+
+**Name in code**: KeywordDensityAssessment
+
+**Title URL**: https://yoa.st/33v (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33w (link placement is in bold in the feedback strings)
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -50 | kd > 3.5 | The exact-match keyword density is X which is way over the advised 2.5% maximum; the focus keyword was found X times. |
-| Red | -10 | 2.5 < kd ≤ 3.5 | The exact-match keyword density is X which is over the advised 2.5% maximum; the focus keyword was found X times. |
-| Red | 4 | 0 kd | The exact-match keyword density is X, which is too low; the focus keyword was found 0 times. |
-| Red | 4 | 0 < kd ≤ 0.5 | The exact-match keyword density is X, which is too low; the focus keyword was found X times. |
-| Green | 9 | 0.5 < kd ≤ 2.5 | The exact-match keyword density is X, which is great. the focus keyword was found X times. |
+| Red | -50 | kd > 3.5 | **Keyphrase density**: X. This is way over the advised X maximum; the focus keyword was found X times. **Don't overoptimize**! |
+| Red | -10 | 2.5 < kd ≤ 3.5 | **Keyphrase density**: X. This is over the advised X maximum; the focus keyphrase was found X times. **Don't overoptimize**! |
+| Red | 4 | 0 kd | **Keyphrase density**: X. This is too low; the focus keyphrase was found X times. **Focus on your keyphrase**! |
+| Red | 4 | 0 < kd ≤ 0.5 | **Keyphrase density**: X. This is too low; the focus keyphrase was found X times. **Focus on your keyphrase**! |
+| Green | 9 | 0.5 < kd ≤ 2.5 | **Keyphrase density**: X. This is great! |
 
 ### 4) Keyword contains stopwords (KeywordStopWordsAssessment)
 
