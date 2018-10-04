@@ -211,7 +211,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 |------|------|---------|-------------|
 | Red | 3 | <30% of subheadings reflect the topic | **Keyphrase in subheading**: **Use more keywords or synonyms in your subheadings**! |
 | Red | 3 | >75% of subheadings reflect the topic | **Keyphrase in subheading**: More than 75% of your subheadings reflect the topic of your copy. That's too much. **Don't over-optimize**! |
-| Green | 9 | the only subheading reflects the topic | **Keyphrase in subheading**: Your subheading reflects the topic of your copy. Good job! |
+| Green (in cornerstone: Orange) | 9 (in cornerstone: 6) | the only subheading reflects the topic | **Keyphrase in subheading**: Your subheading reflects the topic of your copy. Good job! |
 | Green | 9 | 30-75% subheadings reflect the topic | **Keyphrase in subheading**: __ % of your subheadings reflect the topic of your copy. Good job! |
 
 
