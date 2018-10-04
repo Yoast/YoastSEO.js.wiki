@@ -75,7 +75,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 * Overall score = (sum of individual scores)/(number of results *9 ) * 10
 * Round this number.
 
-## Individual assessments
+## Keyphrase-based SEO assessments
 ### 1) Keyphrase in introduction
 
 **What it does**: Checks whether words from the keyphrase can be found in the first paragraph of the text.
@@ -245,8 +245,48 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 							
  							
-						
+### 9) URL keyword assessment
+
+**What it does**: Checks if the keyphrase is used in the page title.
+
+**Uses synonyms**: no
+
+**Name in code**: UrlKeywordAssessment
+
+**Title URL**: https://yoa.st/33o (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33p (link placement is in bold in the feedback strings)
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| For short keyphrases (1-2 content words) |------|---------|-------------|
+| Orange | 6 | Not all content words are in URL | **Keyphrase in slug**: (Part of) your keyphrase does not appear in the slug. **Change that**! |
+| Green | 9 | For short keyphrases (1-2 content words): All content words are in URL | **Keyphrase in slug**: Great work! |
+| Green | 9 | For longer keyphrases (>2 content words): All content words are in URL | **Keyphrase in slug**: More than half of your keyphrase appears in the slug. That's great! |								
 							
+
+
+### 10) Previously used keywords
+
+**What it does**: Checks if the words from the keyphrase were previously used in a keyphrase for a different post.
+
+**Uses synonyms**: no
+
+**Name in code**: PreviouslyUsedKeyword
+
+**Title URL**: https://yoa.st/33x (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33y (link placement is in bold in the feedback strings)
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 1 | Keyword has been used before >1 times | **Previously used focus keyphrase**: You've used this focus keyword X times before. **Do not use your focus keyphrase more than once**. |
+| Orange | 6 | Keyword has been used before 1 time | **Previously used focus keyphrase**: You've used this focus keyword once before. **Do not use your focus keyphrase more than once**. |
+| Green | 9 | Keyword hasn't been used before | **Previously used focus keyphrase**: You've not used this focus keyphrase before, very good. |
+
+
+## Other SEO assessments
+
 
 
 ### 10) Text length (TextLengthAssessment)
@@ -289,12 +329,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Orange (cornerstone: red) | 6 (cornerstone: 3) | Title width < 300 px | The SEO title is too short. Use the space to add keyword variations or create compelling call-to-action copy. |
 | Green | 9 | Title width between 400 and 600 px | The SEO title has a nice length. |
 
-### 15) URL keyword assessment (UrlKeywordAssessment)
 
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | No keyword in URL | The focus keyword does not appear in the URL for this page. If you decide to rename the URL be sure to check the old URL 301 redirects to the new one! |
-| Green | 9 | URL contains keyword | The focus keyword appears in the URL for this page. |
 
 ### 16) URL length assessment (UrlLengthAssessment)
 
@@ -308,13 +343,6 @@ Per-word matching, filtering out of function words and morphological forms of ke
 |------|------|---------|-------------|
 | Orange | 5 | URL contains stopwords | The slug for this page contains X stop words, consider removing them. |
 
-### 18) Previously used keywords (PreviouslyUsedKeyword)
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | 1 | Keyword has been used before more than 1 time | You've used this focus keyword X times before. It’s probably a good idea to read about why you should not use your focus keyword more than once. |
-| Orange | 6 | Keyword has been used before 1 time | You've used this focus keyword once before. It’s probably a good idea to read about why you should not use your focus keyword more than once. |
-| Green | 9 | Keyword hasn't been used before | You've never used this focus keyword before, very good. |
 
 ### 19) Taxonomy text length (for taxonomy pages) (TaxonomyTextLengthAssessment)
 
