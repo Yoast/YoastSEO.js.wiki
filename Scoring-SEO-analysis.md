@@ -321,11 +321,37 @@ The feedback is returned only if a competing link is found.
 
 **Call to action URL**: https://yoa.st/33y (link placement is in bold in the feedback strings)
 
+KeywordDistribution
+The keyword should be evenly distributed over the copy.
+Current: GOOD if the minimal distance between keyword occurrences is <40% of the text length, okay if it is between 40-50%, bad if >50%.
+Proposal:
+(1) For every sentence: if keywordLength < 4, GOOD if all content words from the keyphrase are in the sentence, OK if some but not all are, BAD if none; if keyword >= 4, GOOD if all content words from the keyphrase are in the sentence, or at least 3 content words from the keyphrase are in the sentence and the rest are in the neighbour sentences, OK if only some content words from the keyphrase are found in the sentence but not all, BAD if none.
+(2) Step function: start with the first third of the text (based on the total number of sentences) and calculate an average score over all sentences in this set. Move down by one sentence, calculate an average score again. Continue until the end of the text is reached.
+(3) For every step calculate an eventual punishment if not all content words from the keyphrase were used in the step. The punishment is either 0 (if all content words were used) or 0.5 if not all keyphrase words were used. The punishments are then averaged over all steps.
+(4) Compute a Gini coefficient over all steps. The Gini coefficient shows how uniform the distribution is ranging from 0 for a perfectly uniform distribution to 1 for a horribly un-uniform distribution. Add the averaged punishment (which is a value from 0 to 0.5). Calculate the scores: GOOD if the final score <- 0.4, OK if between 0.4 and 0.6, BAD otherwise.
+
+
+### 11) Keyphrase distribution
+
+**What it does**: Checks how well the words from the keyphrase are distributed throughout the text. For exact implementation check out https://github.com/Yoast/YoastSEO.js/issues/1558.
+
+**Uses synonyms**: no
+
+**When applies**: If there is a text of at least 200 words and a keyword.
+
+**Name in code**: KeyphraseDistribution
+
+**Title URL**: https://yoa.st/33q (link placement is in bold in the feedback strings)
+
+**Call to action URL**: https://yoa.st/33u (link placement is in bold in the feedback strings)
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 1 | Keyword has been used before >1 times | **Previously used focus keyphrase**: You've used this focus keyword X times before. **Do not use your focus keyphrase more than once**. |
-| Orange | 6 | Keyword has been used before 1 time | **Previously used focus keyphrase**: You've used this focus keyword once before. **Do not use your focus keyphrase more than once**. |
-| Green | 9 | Keyword hasn't been used before | **Previously used focus keyphrase**: You've not used this focus keyphrase before, very good. |
+| Grey | 0 |  | **Keyphrase distribution**: **Include your keyphrase or its synonyms in the text so that we can check keyword distribution**. |
+| Red | 1 | The resulting score is >0.6 | **Keyphrase distribution**: Very uneven. Large parts of your text do not contain the keyphrase or its synonyms. **Distibute them more evenly**. |
+| Orange | 6 | The resulting score is between 0.4 and 0.6 | **Keyphrase distribution**: Uneven. Some parts of your text do not contain your keyphrase or its synonyms. **Distribute them more evenly**. |
+| Green | 9 | The resulting score is <0.4 | **Keyphrase distribution**: Good job!  |
+
 
 
 ## Other SEO assessments
