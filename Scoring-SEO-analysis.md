@@ -218,7 +218,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 ### 6) Competing links
 
-**What it does**: Checks if there are links in the text, whose link text
+**What it does**: Checks if there are links in the text, whose link text contains keyphrase.
 
 **Uses synonyms**: yes
 
