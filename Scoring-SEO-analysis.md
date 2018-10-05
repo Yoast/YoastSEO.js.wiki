@@ -17,6 +17,7 @@ Use the links below to quickly jump to the relevant information
   * [Page title keyword](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#8-page-title-keyword-assessment)
   * [URL keyword](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#9-url-keyword-assessment)
   * [Previously used keywords](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#10-previously-used-keywords)
+  * [Keyphrase distribution](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#11-keyphrase-distribution)
 * [Other SEO assessments](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#other-seo-assessments)
   * [Text length](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#11-text-length)
   * [Outbound links](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#12-outbound-links)
