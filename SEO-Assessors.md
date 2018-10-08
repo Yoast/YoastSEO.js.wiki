@@ -49,4 +49,4 @@
 
 ## Premium
 
-Keyword distribution is added (not on taxonomy pages and related keywords).
+Keyword distribution is added (not on related keywords).
