@@ -328,7 +328,7 @@ The feedback is returned only if a competing link is found.
 
 **What it does**: Checks how well the words from the keyphrase are distributed throughout the text. For exact implementation check out https://github.com/Yoast/YoastSEO.js/issues/1558.
 
-**Uses synonyms**: no
+**Uses synonyms**: yes
 
 **When applies**: If there is a text of at least 200 words and a keyword.
 
