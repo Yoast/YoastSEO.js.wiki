@@ -67,8 +67,8 @@ Below is a detailed overview of how scores for the readability assessments are c
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 3 | > 30% (cornerstone: 25) | **Sentence length**: X of the sentences contain more than X words, which is more than the recommended maximum of X. **Try to shorten the sentences**. |
-| Orange | 6 | Between 25 and 30& (cornerstone: 20-25) | **Sentence length**: X of the sentences contain more than X words, which is more than the recommended maximum of X. **Try to shorten the sentences**. |
+| Red | 3 | > 30% (cornerstone: 25%) | **Sentence length**: X of the sentences contain more than X words, which is more than the recommended maximum of X. **Try to shorten the sentences**. |
+| Orange | 6 | Between 25 and 30% (cornerstone: 20-25%) | **Sentence length**: X of the sentences contain more than X words, which is more than the recommended maximum of X. **Try to shorten the sentences**. |
 | Green | 9 | ≤ 25% (cornerstone: ≤ 20%) | **Sentence length**: great!
 
 ### 4) Consecutive sentences
