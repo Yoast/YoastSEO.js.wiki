@@ -57,7 +57,7 @@ Below is a detailed overview of how scores for the readability assessments are c
 
 ### 3) Sentence length
 
-**What it does**: Checks whether the sentences exceed the recommended maximum length (English: 20 words)
+**What it does**: Checks whether the sentences exceed the recommended maximum length (default: 20 words, IT: 25 words, RU: 15 words)
 
 **Name in code**: SentenceLengthInTextAssessment
 
