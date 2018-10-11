@@ -492,7 +492,7 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 | Green | 9 | Meta description between 120 and 156 | **Meta description length**: Well done! |
 
 
-### 18) Taxonomy text length (for taxonomy pages) ()
+### 18) Taxonomy text length (for taxonomy pages)
 
 **What it does**: Checks if the taxonomy page has a good length.
 
@@ -506,8 +506,8 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -20 | Between 0 and 50 | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
-| Red | -10 | Between 50 and 100 words | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
-| Red | 5 | Between 100 and and 125 words | **Text length**: the text contains X words. This is below the recommended minimum of 300 words. **Add more content**. |
-| Orange | 7 | Between 125 and 150 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 300 words. **Add a bit more copy**. |
+| Red | -20 | Between 0 and 50 | **Text length**: the text contains X words. This is far below the recommended minimum of 150 words. **Add more content**. |
+| Red | -10 | Between 50 and 100 words | **Text length**: the text contains X words. This is far below the recommended minimum of 150 words. **Add more content**. |
+| Red | 5 | Between 100 and and 125 words | **Text length**: the text contains X words. This is below the recommended minimum of 150 words. **Add more content**. |
+| Orange | 7 | Between 125 and 150 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 150 words. **Add a bit more copy**. |
 | Green | 9 | More than 150 words | **Text length**: the text contains X words. Good job! |
