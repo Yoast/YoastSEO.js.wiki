@@ -194,13 +194,13 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Green | 9 | 1-2 within-sentence matches | **Keyphrase in meta description**: Focus keyphrase or synonym appear in metadescription. Well done! |
 
 
-### 5) Keyword in subheadings
+### 5) Keyphrase in subheadings
 
-**What it does**: Checks whether the subheadings reflect the topic of the copy (based on keyphrase or synonyms). A subheading is considered to reflect the topic if > half of (content) words from the keyphrase are used in it.
+**What it does**: Checks whether the subheadings reflect the topic of the copy (based on keyphrase or synonyms). A subheading is considered to reflect the topic if at least one (content) word from the keyphrase is used in it.
 
 **Uses synonyms**: yes
 
-**When applies**: If there is is a text with at least one subheading and a keyword.
+**When applies**: If there is is a text with at least one subheading and a keyphrase.
 
 **Name in code**: SubHeadingsKeywordAssessment
 
@@ -210,10 +210,9 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | 3 | <30% of subheadings reflect the topic | **Keyphrase in subheading**: **Use more keywords or synonyms in your subheadings**! |
-| Red | 3 | >75% of subheadings reflect the topic | **Keyphrase in subheading**: More than 75% of your subheadings reflect the topic of your copy. That's too much. **Don't over-optimize**! |
-| Green (in cornerstone: Orange) | 9 (in cornerstone: 6) | the only subheading reflects the topic | **Keyphrase in subheading**: Your subheading reflects the topic of your copy. Good job! |
-| Green | 9 | 30-75% subheadings reflect the topic | **Keyphrase in subheading**: __ % of your subheadings reflect the topic of your copy. Good job! |
+| Orange | 6 | None of subheadings reflect the topic | **Keyphrase in subheading**: **Use more keyphrases or synonyms in your subheadings**! |
+| Green | 9 | One subheading reflects the topic | **Keyphrase in subheading**: Your subheading reflects the topic of your copy. Good job! |
+| Green | 9 | More than one subheadings reflect the topic | **Keyphrase in subheading**: __ (out of __) subheadings reflect the topic of your copy. Good job! |
 
 
 
@@ -324,9 +323,9 @@ The feedback is returned only if a competing link is found.
 
 
 
-### 11) Keyphrase distribution
+### 11) Keyphrase distribution (only in Premium)
 
-**What it does**: Checks how well the words from the keyphrase are distributed throughout the text. For exact implementation check out https://github.com/Yoast/YoastSEO.js/issues/1558.
+**What it does**: Checks how well the words from the keyphrase are distributed throughout the text. For exact implementation check out https://github.com/Yoast/YoastSEO.js/issues/1558 and https://github.com/Yoast/YoastSEO.js/issues/1868.
 
 **Uses synonyms**: yes
 
@@ -340,7 +339,7 @@ The feedback is returned only if a competing link is found.
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Grey | 0 | Keyphrase was not set or not used in the text | **Keyphrase distribution**: **Include your keyphrase or its synonyms in the text so that we can check keyword distribution**. |
+| Red | 3 | Keyphrase was not set or not used in the text | **Keyphrase distribution**: **Include your keyphrase or its synonyms in the text so that we can check keyword distribution**. |
 | Red | 1 | The resulting score is >0.6 | **Keyphrase distribution**: Very uneven. Large parts of your text do not contain the keyphrase or its synonyms. **Distibute them more evenly**. |
 | Orange | 6 | The resulting score is between 0.4 and 0.6 | **Keyphrase distribution**: Uneven. Some parts of your text do not contain your keyphrase or its synonyms. **Distribute them more evenly**. |
 | Green | 9 | The resulting score is <0.4 | **Keyphrase distribution**: Good job!  |
