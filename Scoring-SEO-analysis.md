@@ -287,7 +287,7 @@ The feedback is returned only if a competing link is found.
  							
 ### 9) URL keyword assessment
 
-**What it does**: Checks if the keyphrase is used in the page title.
+**What it does**: Checks if the keyphrase is used in the URL.
 
 **Uses synonyms**: no
 
