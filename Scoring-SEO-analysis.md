@@ -174,7 +174,7 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 ### 4) Keyword is in meta description
 
-**What it does**: Checks whether the (content) words from the keyphrase are used in the metadescription.
+**What it does**: Checks whether all (content) words from the keyphrase are used in the metadescription.
 
 **Uses synonyms**: yes
 
@@ -189,9 +189,9 @@ Per-word matching, filtering out of function words and morphological forms of ke
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 3 | 0 keyword matches | **Keyprhase in meta description**: The metadescription has been specified, but it does not contain the focus keyphrase. **Fix that**! |
-| Red | 3 | >2 within-sentence matches | **Keyphrase in meta description**: The meta description contains the focus keyword __ times, which is over the advised maximum of 2 times. **Limit that**! |
+| Red | 3 | >2 sentences with a found match | **Keyphrase in meta description**: The meta description contains the focus keyword __ times, which is over the advised maximum of 2 times. **Limit that**! |
 | Orange | 6 | not all words are within metadescription | **Keyphrase in meta description**: All words of focus keyphrase or synonym appear in the metadescription, but not within one sentence. **Try to use them in one sentence**. |
-| Green | 9 | 1-2 within-sentence matches | **Keyphrase in meta description**: Focus keyphrase or synonym appear in metadescription. Well done! |
+| Green | 9 | 1-2 sentences with a found match | **Keyphrase in meta description**: Focus keyphrase or synonym appear in metadescription. Well done! |
 
 
 ### 5) Keyphrase in subheadings
