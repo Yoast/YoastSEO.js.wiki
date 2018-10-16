@@ -16,6 +16,7 @@
 * Title width (PageTitleWidthAssesment)
 * URL length assessment (UrlLengthAssessment)
 * URL stopwords assessment (UrlStopWordsAssessment)
+* Previously used keywords (previouslyUsedKeywords)
 
 ## Taxonomy assessor
 
@@ -30,6 +31,7 @@
 * Title width (PageTitleWidthAssesment)
 * URL length assessment (UrlLengthAssessment)
 * URL stopwords assessment (UrlStopWordsAssessment)
+* Previously used keywords (previouslyUsedKeywords)
 
 ## Related keywords (all keywords after the first)
 
@@ -39,6 +41,7 @@
 * Keyword in metadescription (MetaDescriptionKeywordAssessment)
 * Keyword in image alt attributes (textImagesAssessment)
 * Competing links (TextCompetingLinksAssessment)
+* Previously used keywords (previouslyUsedKeywords)
 
 ## Related keywords taxonomy
 
@@ -46,6 +49,7 @@
 * Keyphrase length (KeyphraseLengthAssessment)
 * Keyword density (KeywordDensityAssessment)
 * Keyword in metadescription (MetaDescriptionKeywordAssessment)
+* Previously used keywords (previouslyUsedKeywords)
 
 ## Premium
 
