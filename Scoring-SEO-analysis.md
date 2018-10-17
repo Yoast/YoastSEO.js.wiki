@@ -11,7 +11,7 @@ Use the links below to quickly jump to the relevant information
   * [Keyphrase length](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#2-keyphrase-length)
   * [Keyword density](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#3-keyword-density)
   * [Keyword in meta description](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#4-keyword-is-in-meta-description)
-  * [Keyword in subheadings](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#5-keyword-in-subheadings)
+  * [Keyword in subheadings](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#5-keyphrase-in-subheadings) 
   * [Competing links](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#6-competing-links)
   * [Keyword in image alt attributes](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#7-keyword-in-image-alt-attributes)
   * [Page title keyword](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#8-page-title-keyword-assessment)
