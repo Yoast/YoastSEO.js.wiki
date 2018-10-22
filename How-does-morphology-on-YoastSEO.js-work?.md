@@ -43,10 +43,10 @@ The research
 
 
 ### Who calls whom
-1. The plugin [requires morphological data](https://github.com/Yoast/my-yoast/issues/1918) from the private repository `Yoast/YoastSEO.js-premium-configuration` and [supplies these data](https://github.com/Yoast/wordpress-seo-premium/issues/1977) to the webworker as a `researchDataProvider`.
+1. The plugin [requires morphological data](https://github.com/Yoast/my-yoast/issues/1918) from the private repository `Yoast/YoastSEO.js-premium-configuration` and [supplies these data](https://github.com/Yoast/wordpress-seo-premium/issues/1977) to the webworker as a `researchData`.
 2. The webworker creates a `Researcher` with the provided morphological data and supplies this Researcher as an argument to the SEO asssessors (regular and cornerstone) that it calls.
 
-_Right now, **content** assessors do not receive this Researcher as input and create a new one (without morphological data available) on the fly every time it is needed. As soon as word-lists for readability analysis (e.g., transition words) are transferred to `dataProvider`, on-demand functionality), this will have to be adjusted._
+_Right now, **content** assessors do not receive this Researcher as input and create a new one (without morphological data available) on the fly every time it is needed. As soon as word-lists for readability analysis (e.g., transition words) are transferred to `data`, on-demand functionality), this will have to be adjusted._
 
 3. SEO assessor calls SEO assessments and SEO assessments call their specific researches as normal.
 4. Some SEO-specific researches require morphological analysis of keyphrase and synonyms, and some do not. Almost all researches that search for keyword or synonyms (in text, headings, tags, metadescription, etc.) require morphological analysis. You can see [here](https://github.com/Yoast/YoastSEO.js/issues/1558) if your research in question requires morphological analysis.
