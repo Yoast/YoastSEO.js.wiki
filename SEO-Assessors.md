@@ -1,3 +1,7 @@
+## Which assessor?
+![Overview of used assessors in YoastSEO.js](https://drive.google.com/file/d/1492UuiV1lw7sDgOMFIvljajdhvbvMt6W/view?usp=sharing)
+
+
 ## Standard SEO assessor (Focus keyphrase)
 
 * Keyphrase in introduction (IntroductionKeywordAssessment)
