@@ -1,4 +1,4 @@
-## Standard SEO assessor (first keyword)
+## Standard SEO assessor (Focus keyphrase)
 
 * Keyphrase in introduction (IntroductionKeywordAssessment)
 * Keyphrase length (KeyphraseLengthAssessment)
@@ -8,14 +8,15 @@
 * Internal links (InternalLinksAssessment)
 * Page title keyword assessment (TitleKeywordAssessment)
 * URL keyword assessment (UrlKeywordAssessment)
-* Length of metadescription (MetaDescriptionLengthAssessment)
-* Keyword in subheadings (SubHeadingsKeywordAssessment)
-* Keyword in image alt attributes (textImagesAssessment)
-* Text length (TextLengthAssessment)
-* Outbound links (OutboundLinksAssessment)
-* Title width (PageTitleWidthAssesment)
-* URL length assessment (UrlLengthAssessment)
+* Length of metadescription (MetaDescriptionLengthAssessment) -> [different scores in Cornerstone](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#17-length-of-meta-description)
+* Keyword in subheadings (SubHeadingsKeywordAssessment) -> [different scores in Cornerstone](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#5-keyphrase-in-subheadings)
+* Keyword in image alt attributes (textImagesAssessment) -> [different scores in Cornerstone](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#7-keyword-in-image-alt-attributes)
+* Text length (TextLengthAssessment) -> [different boundaries and scores in Cornerstone](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#11-text-length)
+* Outbound links (OutboundLinksAssessment) -> [different scores in Cornerstone](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#12-outbound-links)
+* Title width (PageTitleWidthAssesment) -> [different scores in Cornerstone](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#14-title-width)
+* URL length assessment (UrlLengthAssessment) -> [different scores in Cornerstone](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#15-url-length-assessment)
 * URL stopwords assessment (UrlStopWordsAssessment)
+* Keyphrase consists of function words only (FunctionWordsInKeyphrase)
 * Previously used keywords (previouslyUsedKeywords)
 
 ## Taxonomy assessor
@@ -31,6 +32,7 @@
 * Title width (PageTitleWidthAssesment)
 * URL length assessment (UrlLengthAssessment)
 * URL stopwords assessment (UrlStopWordsAssessment)
+* Keyphrase consists of function words only (FunctionWordsInKeyphrase)
 * Previously used keywords (previouslyUsedKeywords)
 
 ## Related keywords (all keywords after the first)
