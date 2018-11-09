@@ -524,6 +524,8 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 
 **Call to action URL**: https://yoa.st/34k (link placement is in bold in the feedback strings)
 
+### Regular version
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | -20 | Between 0 and 50 | **Text length**: the text contains X words. This is far below the recommended minimum of 150 words. **Add more content**. |
@@ -531,6 +533,16 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 | Orange | 5 | Between 100 and and 125 words | **Text length**: the text contains X words. This is below the recommended minimum of 150 words. **Add more content**. |
 | Orange | 7 | Between 125 and 150 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 150 words. **Add a bit more copy**. |
 | Green | 9 | More than 150 words | **Text length**: the text contains X words. Good job! |
+
+### Recalibrated version
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | -20 | Between 0 and 49 words (cornerstone: between 0 and 0) | **Text length**: the text contains X words. This is far below the recommended minimum of 250 words. **Add more content**. |
+| Red | -10 | Between 50 and 99 words | **Text length**: the text contains X words. This is far below the recommended minimum of 250 words. **Add more content**. |
+| Red | 3 | Between 100 and and 199 words | **Text length**: the text contains X words. This is below the recommended minimum of 250 words. **Add more content**. |
+| Orange | 6 | Between 200 and 249 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 250 words. **Add a bit more copy**. |
+| Green | 9 | More than 250 words | **Text length**: the text contains X words. Good job! |
 
 ### 19) Single H1 assessment (only available in recalibrated version)
 
