@@ -26,8 +26,8 @@ Use the links below to quickly jump to the relevant information
   * [URL length](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#15-url-length-assessment)
   * [URL stopwords](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#16-url-stopwords-assessment)
   * [Length of meta description](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#17-length-of-meta-description)
-  * [Text length for taxonomy pages](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#18-taxonomy-text-length-for-taxonomy-pages-)
-  * [Single H1 assessment](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#19-single-h1-assessment-)
+  * [Text length for taxonomy pages](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#18-taxonomy-text-length-for-taxonomy-pages)
+  * [Single H1 assessment](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#19-single-h1-assessment)
 
 ## How are keyphrase-related assessments affected by language and plugin version?
 
