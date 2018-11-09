@@ -394,6 +394,8 @@ The feedback is returned only if a competing link is found.
 
 **Call to action URL**: https://yoa.st/34g (link placement is in bold in the feedback strings)
 
+### Regular version
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Orange (cornerstone: red) | 6 (cornerstone: 3) | No links | **Outbound links**: No outbound links appear in this page. **Add some**! |
@@ -401,7 +403,16 @@ The feedback is returned only if a competing link is found.
 | Green | 8 | There are both followed and no-followed links | **Outbound links**: There are both nofollowed and normal outbound links on this page. Good job! |
 | Green | 9 | All links are followed | **Outbound links**: Good job! |
 
+### Recalibrated version
 
+In the recalibrated version, the only change is that a red bullet (score 3) instead of orange (score 6) is returned when there are no outbound links on the page. 
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | 3 | No links | **Outbound links**: No outbound links appear in this page. **Add some**! |
+| Orange | 7 | All links are no-followed | **Outbound links**: All outbound links on this page are nofollowed. **Add some normal links**. |
+| Green | 8 | There are both followed and no-followed links | **Outbound links**: There are both nofollowed and normal outbound links on this page. Good job! |
+| Green | 9 | All links are followed | **Outbound links**: Good job! |
 
 ### 13) Internal links
 
