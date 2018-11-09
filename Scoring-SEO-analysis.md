@@ -162,6 +162,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Call to action URL**: https://yoa.st/33w (link placement is in bold in the feedback strings)
 
+### Regular version
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | -50 | kd > 3.5 | **Keyphrase density**: X. This is way over the advised X maximum; the focus keyword was found X times. **Don't overoptimize**! |
@@ -170,7 +172,17 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Red | 4 | 0 < kd ≤ 0.5 | **Keyphrase density**: X. This is too low; the focus keyphrase was found X times. **Focus on your keyphrase**! |
 | Green | 9 | 0.5 < kd ≤ 2.5 | **Keyphrase density**: X. This is great! |
 
+### Recalibrated version
 
+In the recalibrated version, the recommended keyphrase density differs depending on whether morphological forms of keywords are available or not. In addition, keyphrase length is used as a weighting factor when calculating keyphrase density. In the feedback, the _number_ of recommended/found keyphrase occurrences is returned, rather than the keyphrase density itself. 
+
+| Bullet | Score | Criterion                                             | Feedback                                                                                                                                                                  |
+|--------|-------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Red    | -50   | kd > 4                                                | **Keyphrase density**: The focus keyphrase was found X times. That's way more than the recommended maximum of X times for a text of this length. **Don't overoptimize**!  |
+| Red    | -10   | 3 < kd ≤ 4 (3.5 < kd ≤ 4 for multiple word forms)     | **Keyphrase density**: The focus keyphrase was found X times. That's more than the recommended maximum of X times for a text of this length. **Don't overoptimize**!      |
+| Red    | 4     | 0 kd                                                  | **Keyphrase density**: The focus keyphrase was found 0 times. That's less than the recommended minimum of X times for a text of this length. **Focus on your keyphrase**! |
+| Red    | 4     | 0 < kd ≤ 0.5                                          | **Keyphrase density**: The focus keyphrase was found X times. That's less than the recommended minimum of X times for a text of this length. **Focus on your keyphrase**! |
+| Green  | 9     | 0.5 < kd ≤ 3 (0.5 < kd ≤ 3.5 for multiple word forms) | **Keyphrase density**: The focus keyphrase was found X times. This is great!                                                                                              |
 
 ### 4) Keyword is in meta description
 
