@@ -454,7 +454,7 @@ In the recalibrated version, the only change is that a red bullet (score 3) inst
 | Green | 9 | Title width between 400 and 600 px | **SEO title width**: Good job! |
 
 
-### 15) URL length assessment
+### 15) URL length assessment (not available in recalibrated version)
 
 **What it does**: Checks if the URL has a good length.
 
@@ -474,7 +474,7 @@ Feedback is only returned if a slug is too long. In case of normal length no fee
 
 
 
-### 16) URL stopwords assessment
+### 16) URL stopwords assessment (not available in recalibrated version)
 
 **What it does**: Checks if stop words are used in the URL.
 
@@ -531,3 +531,11 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 | Orange | 5 | Between 100 and and 125 words | **Text length**: the text contains X words. This is below the recommended minimum of 150 words. **Add more content**. |
 | Orange | 7 | Between 125 and 150 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 150 words. **Add a bit more copy**. |
 | Green | 9 | More than 150 words | **Text length**: the text contains X words. Good job! |
+
+### 19) Single H1 assessment (only available in recalibrated version)
+
+| Bullet | Score | Criterion                                                       | Feedback                                                                                                                                                          |
+|--------|-------|-----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Red    | 1     | There is an H1 heading elsewhere than the beginning of the text | **Single title**: H1s should only be used as your main title. **Find all H1s in your text that aren't your main title and change them to a lower heading level**! |
+
+Feedback is only returned if there is an H1 heading elsewhere than at the beginning of the text. Otherwise no feedback is provided.
