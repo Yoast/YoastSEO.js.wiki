@@ -286,6 +286,7 @@ The feedback is returned only if a competing link is found.
 
 **Call to action URL**: https://yoa.st/33h (link placement is in bold in the feedback strings)
 
+### Regular version
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
@@ -294,6 +295,9 @@ The feedback is returned only if a competing link is found.
 | Orange | 6 | SEO title does not contain an exact match | **Keyphrase in title**: Does not contain the exact match. **Try to write the exact match of your keyphrase in the SEO title**. |
 | Green | 9 | SEO title contains the exact match of the focus keyword at beginning | **Keyphrase in title**: The exact match of the focus keyphrase appears at the beginning of the SEO title. Good job! |
 
+### Recalibrated version
+
+The scoring and feedback are the same in the recalibrated version. However, when function words precede the keyphrase in the title they are filtered out when determining the position of the keyphrase in the title.
 							
  							
 ### 9) URL keyword assessment
