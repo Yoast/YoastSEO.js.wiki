@@ -27,6 +27,7 @@ Use the links below to quickly jump to the relevant information
   * [URL stopwords](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#16-url-stopwords-assessment)
   * [Length of meta description](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#17-length-of-meta-description)
   * [Text length for taxonomy pages](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#18-taxonomy-text-length-for-taxonomy-pages-)
+  * [Single H1 assessment](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#19-single-h1-assessment-)
 
 ## How are keyphrase-related assessments affected by language and plugin version?
 
@@ -538,7 +539,7 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
-| Red | -20 | Between 0 and 49 words (cornerstone: between 0 and 0) | **Text length**: the text contains X words. This is far below the recommended minimum of 250 words. **Add more content**. |
+| Red | -20 | Between 0 and 49 words | **Text length**: the text contains X words. This is far below the recommended minimum of 250 words. **Add more content**. |
 | Red | -10 | Between 50 and 99 words | **Text length**: the text contains X words. This is far below the recommended minimum of 250 words. **Add more content**. |
 | Red | 3 | Between 100 and and 199 words | **Text length**: the text contains X words. This is below the recommended minimum of 250 words. **Add more content**. |
 | Orange | 6 | Between 200 and 249 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 250 words. **Add a bit more copy**. |
