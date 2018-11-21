@@ -265,14 +265,25 @@ The feedback is returned only if a competing link is found.
 
 **Call to action URL**: https://yoa.st/33d (link placement is in bold in the feedback strings)
 
+### Regular version
+
 
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 3 | No images | **Image alt attributes**: No images appear on this page. **Add some**! |
 | Orange (in cornerstone: Red) | 6 (in cornerstone: 3) | No images with keyphrase/synonyms in alt-tags | **Image alt attributes**: Images on this page do not have alt attributes with words from your keyphrase. **Fix that**! |
-| Green | 9 | Some images have alt-tags with the focus keyword | **Image alt attributes**: Some images on this page contain alt attributes with words from your keyphrase! Good job! |
+| Green | 9 | At least one image has alt-tags with the focus keyword | **Image alt attributes**: Some images on this page contain alt attributes with words from your keyphrase! Good job! |
 
+### Recalibrated version
 
+| Bullet | Score | Criterion | Feedback |
+|---------|-------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Red | 3 | No images | **Image alt attributes**: No images appear on this page. **Add some**! |
+| Orange | 6 | No images with keyphrase/synonym in alt-tags | **Image alt attributes**: Images on this page do not have alt attributes with at least half of the words from your keyphrase. **Fix that**! |
+| Orange | 6 | There are at least 5 images and less than 30% have an alt-tag with keyphrase/synonym | **Image alt attributes**: Out of X images on this page, only X has an alt attribute with at least half of the words from your keyphrase. **Fix that**! |
+| Orange | 6 | There are at least 5 images and more than 70% have an alt-tag with keyphrase/synonym | **Image alt attributes**: Out of X images on this page, X have alt attributes with at least half of the words from the keyphrase. That's a bit much. **Only include the focus keyphrase when it really fits the image**. |
+| Green | 9 | There are less than 5 images and at least one has an alt-tag with a keyphrase/synonym | **Image alt attributes**: Out of X images on this page, X have alt attributes with at least half of the words from the keyphrase. Good job! |
+| Green | 9 | There are at least 5 images and between 30 and 75% have an alt-tag with a keyphrase/synonym | **Image alt attributes**: Out of X images on this page, X have alt attributes with at least half of the words from the keyphrase. Good job! |
 
 ### 8) Page title keyword assessment
 
