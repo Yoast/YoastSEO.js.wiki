@@ -142,6 +142,8 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Call to action URL**: https://yoa.st/33j (link placement is in bold in the feedback strings)
 
+### Regular version
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | -999 | No focus keyword set | **Keyphrase length**: No focus keyphrase was set for this page. **Set a focus keyphrase in order to calculate your SEO score**. |
@@ -149,6 +151,16 @@ Per-word matching, filtering out of function words and morphological forms of ke
 | Orange | 6 | Key phrase length between 5-8 words | **Keyphrase length**: The keyphrase is x words long. That's more than the recommended maximum of 4 words. **Make it shorter**! |
 | Green | 9 | Key phrase length between 1-4 words | **Keyphrase length**: Good job! |
 
+### Recalibrated version
+
+The maximum allowed keyphrase length is increased for languages without function word support.
+
+|Bullet| Score | Criterion | Feedback |
+|------|------|---------|-------------|
+| Red | -999 | No focus keyword set | **Keyphrase length**: No focus keyphrase was set for this page. **Set a focus keyphrase in order to calculate your SEO score**. |
+| Red | 3 | Keyphrase length > 8 words (> 9 for languages without function words support) | **Keyphrase length**: The keyphrase is x words long. That's way more than the recommended maximum of 4 words. **Make it shorter**! |
+| Orange | 6 | Keyphrase length between 5-8 words (7-9 for languages without function words support) | **Keyphrase length**: The keyphrase is x words long. That's more than the recommended maximum of 4 words. **Make it shorter**! |
+| Green | 9 | Keyphrase length between 1-4 words (1-6 or languages without function words support) | **Keyphrase length**: Good job! |
 
 
 ### 3) Keyword density
