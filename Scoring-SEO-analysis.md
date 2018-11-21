@@ -243,11 +243,13 @@ In the recalibrated version, the recommended keyphrase density differs depending
 
 ### Recalibrated version
 
+Only H2 and H3 subheadings are considered. The boundaries for how many subheadings need to reflect the topic to obtain a green bullet are adjusted. Stricter criteria are specified for languages without function word support. 
+
 | Bullet | Score | Criterion | Feedback |
 |--------|-------|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Red | 3 | Less than 30% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: **Use more keyphrases or synonyms in your higher level subheadings**! |
-| Red | 3 | More than 75% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: More than 75% of your higher level subheadings reflect the topic of your copy. That's too much. **Don't over-optimize**! |
-| Green | 9 | Between 30 and 75% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: (X of) your higher level subheading(s) reflects the topic of your copy. Good job! |
+| Red | 3 | Less than 30% of H2/H3 headings reflect the topic (less than 100% for languages without function word support) | **Keyphrase in subheading**: **Use more keyphrases or synonyms in your higher-level subheadings**! |
+| Red | 3 | More than 75% of H2/H3 headings reflect the topic (N/A for languages without function word support) | **Keyphrase in subheading**: More than 75% of your higher-level subheadings reflect the topic of your copy. That's too much. **Don't over-optimize**! |
+| Green | 9 | Between 30 and 75% of H2/H3 headings reflect the topic (100% for languages without function word support) | **Keyphrase in subheading**: (X of) your higher-level subheading(s) reflects the topic of your copy. Good job! |
 
 
 ### 6) Competing links
@@ -296,6 +298,8 @@ The feedback is returned only if a competing link is found.
 | Green | 9 | At least one image has alt-tags with the focus keyword | **Image alt attributes**: Some images on this page contain alt attributes with words from your keyphrase! Good job! |
 
 ### Recalibrated version
+
+When a copy has more than 4 images, a green bullet is only obtained when the percentage of images with alt-tags containing the keyphrase falls within specified boundaries.
 
 | Bullet | Score | Criterion | Feedback |
 |---------|-------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
