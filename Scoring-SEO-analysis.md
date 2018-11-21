@@ -221,12 +221,21 @@ In the recalibrated version, the recommended keyphrase density differs depending
 
 **Call to action URL**: https://yoa.st/33n (link placement is in bold in the feedback strings)
 
+### Regular version
+
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Orange | 6 | None of subheadings reflect the topic | **Keyphrase in subheading**: **Use more keyphrases or synonyms in your subheadings**! |
 | Green | 9 | One subheading reflects the topic | **Keyphrase in subheading**: Your subheading reflects the topic of your copy. Good job! |
 | Green | 9 | More than one subheadings reflect the topic | **Keyphrase in subheading**: __ (out of __) subheadings reflect the topic of your copy. Good job! |
 
+### Recalibrated version
+
+| Bullet | Score | Criterion | Feedback |
+|--------|-------|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Red | 3 | Less than 30% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: **Use more keyphrases or synonyms in your higher level subheadings**! |
+| Red | 3 | More than 75% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: More than 75% of your higher level subheadings reflect the topic of your copy. That's too much. **Don't over-optimize**! |
+| Green | 9 | Between 30 and 75% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: (X of) your higher level subheading(s) reflects the topic of your copy. Good job! |
 
 
 ### 6) Competing links
