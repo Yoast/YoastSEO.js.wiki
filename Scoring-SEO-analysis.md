@@ -221,7 +221,7 @@ In the recalibrated version, the recommended keyphrase density differs depending
 
 ### 5) Keyphrase in subheadings
 
-**What it does**: Checks whether the subheadings reflect the topic of the copy (based on keyphrase or synonyms). A subheading is considered to reflect the topic if at least one (content) word from the keyphrase is used in it.
+**What it does**: Checks whether the subheadings reflect the topic of the copy (based on keyphrase or synonyms). A subheading is considered to reflect the topic if more than half (content) words from the keyphrase is used in it.
 
 **Uses synonyms**: yes
 
