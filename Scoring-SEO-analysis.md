@@ -288,6 +288,8 @@ The feedback is returned only if a competing link is found.
 
 **Call to action URL**: https://yoa.st/33d (link placement is in bold in the feedback strings)
 
+**What is counted as a keyphrase match**: ≥50% of all (content) words from the keyphrase in the alt tag.
+
 ### Regular version
 
 
