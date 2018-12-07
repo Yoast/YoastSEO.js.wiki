@@ -151,7 +151,7 @@ new Heading( {
 
 
 ### StructuredNode
-A node that represents a piece of structure that is present in the original text, but is not relevant for the further analysis of the text per se. Talking about HTML, this would encompass things like `<div>`, `<section>`, `<aside>`, `<fieldset>` and other HTML block elements. StructuredNode should have `children`, an array of any Nodes (including StructuredNode itself) and a `tag`. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2024).
+A node that represents a piece of structure that is present in the original text, but is not relevant for the further analysis of the text per se. Talking about HTML, this would encompass things like `<div>`, `<section>`, `<aside>`, `<fieldset>` and other HTML block elements. StructuredNode should have `children`, which is an array of any Nodes including StructuredNode itself, and a `tag`. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2024).
 
 <details>
 <summary>Example of a StructuredNode</summary>
