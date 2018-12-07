@@ -66,10 +66,10 @@ tree = {
 </details>
 
 ## Elements of the parser structure
-The parser structure consists of **Node elements** and a very special **TextContainer**. The **TextContainer** contains plain text together with its markup and it is meant to be used by **Node elements**. The **Node elements** contain all functional blocks of the input text, such as paragraphs, headings, lists, list items, etc. Most node elements necessarily include at least one textContainer within their internal structure and they serve input to the analysis within YoastSEO.js (e.g., Paragraph). Other node elements are irrelevant for YoastSEO.js analysis and might contain no TextContainer (e.g., Whitespace).
+The parser structure consists of **Node elements** and a very special **TextContainer**. The **TextContainer** contains plain text together with its markup and it is meant to be used by **Node elements**. The **Node elements** contain all functional blocks of the input text, such as paragraphs, headings, lists, list items, etc. Those node elements that serve input to the analysis within YoastSEO.js (e.g., Paragraph) necessarily include at least one textContainer within their internal structure. The rest of the node elements (irrelevant for YoastSEO.js analysis) might contain no TextContainer (e.g., Whitespace).
 
 ### TextContainer
-The Text element represents a piece of text that can be read by a reader. It contains a plain `text` attribute, where the text is taken from for our analysis, and an array of `formatting` elements, that represent phrasing content. Formatting elements contain the `tag` name, `start` and `end` of the formatting element and any attributes that belong to the formatting element. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2018).
+The Text element represents a piece of text that can be read by a reader. It contains a plain `text` attribute, which is used for our analysis, and an array of `formatting` elements, that represent phrasing content. Formatting elements contain the `tag` name, `start` and `end` of the formatting element and any attributes that belong to the formatting element. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2018).
 
 <details>
 <summary>Example of a TextContainer</summary>
@@ -96,10 +96,10 @@ new TextContainer( {
 
 
 ### Node
-A meta-element that encompasses all structural elements besides TextContainer. It has `type`, `start` and `end` attributes, which these structural elements inherit. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2051).
+A meta-element that encompasses all structural elements besides TextContainer. It has `type`, `start` and `end` attributes, which these structural elements inherit. Developed [here].(https://github.com/Yoast/YoastSEO.js/issues/2051).
 
 ### Paragraph
-A node that represents a paragraph of text, will be used for analysis in some assessments. The Paragraph has a `textContainer` with plain text and a markup. It can also register Paragraph-specific information (e.g., tags), if needed in the future. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2017).
+A node that represents a paragraph of text, will be used for analysis in some assessments. The Paragraph has a `textContainer` with plain text and a markup. It can also register Paragraph-specific information (e.g., tags) if needed in the future. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2017).
 
 <details>
 <summary>Example of a Paragraph</summary>
