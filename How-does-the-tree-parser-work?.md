@@ -17,41 +17,41 @@ Output:
 
 ```js
 tree = {
-	children: [
+	"children": [
 		new StructuredNode( {
-			startIndex: 0;
-			endIndex: 175;
-			children: [
+			"startIndex": 0;
+			"endIndex": 175;
+			"children": [
 				new StructuredNode( {
-					startIndex: 9;
-					endIndex: 165;
-					children: [
+					"startIndex": 9;
+					"endIndex": 165;
+					"children": [
 						new Paragraph( {
-							startIndex: 14;
-							endIndex: 159;
-							textContainer: new TextContainer( {
-								text: "This sentence needs to be read to have value as a sentence.",
-								formatting: [
+							"startIndex": 14;
+							"endIndex": 159;
+							"textContainer": new TextContainer( {
+								"text": "This sentence needs to be read to have value as a sentence.",
+								"formatting": [
 									{
-										tag: "strong",
-										attributes: null,
-										start: 5, // "This ".length
-										end: 13, // "This sentence".length
+										"tag": "strong",
+										"attributes": null,
+										"start": 5, // "This ".length
+										"end": 13, // "This sentence".length
 									},
 									{
-										tag: "strong",
-										attributes: {
-											class: "className",
+										"tag": "strong",
+										"attributes": {
+											"class": "className",
 											"data-extra": "pieceOfData"
 										},
-										start: 14, // "This sentence ".length
-										end: 30, // "This sentence needs to be read".length
+										"start": 14, // "This sentence ".length
+										"end": 30, // "This sentence needs to be read".length
 									},
 									{
-										tag: "em",
-										attributes: null,
-										start: 23, // "This sentence needs to ".length
-										end: 25, // "This sentence needs to be".length
+										"tag": "em",
+										"attributes": null,
+										"start": 23, // "This sentence needs to ".length
+										"end": 25, // "This sentence needs to be".length
 									}
 								]
 							} )
@@ -80,13 +80,13 @@ This <strong>sentence</strong> needs to be read to have value as a sentence.
 
 ```js
 new TextContainer( {
-	text: "This sentence needs to be read to have value as a sentence.",
-	formatting: [
+	"text": "This sentence needs to be read to have value as a sentence.",
+	"formatting": [
 		{
-			tag: "strong",
-			attributes: null,
-			start: 5,
-			end: 13,
+			"tag": "strong",
+			"attributes": null,
+			"start": 5,
+			"end": 13,
 		},
 	]
 } )
@@ -110,12 +110,12 @@ A node that represents a paragraph of text, will be used for analysis in some as
 
 ```js
 new Paragraph( {
-	type: "paragraph"
-	startIndex: 0
-	endIndex: 26
-	new TextContainer( {
-		text: "This is a paragraph."
-		formatting: []
+	"type": "paragraph";
+	"startIndex": 0;
+	"endIndex": 26;
+	"textContainer": new TextContainer( {
+		text: "This is a paragraph.";
+		formatting: [];
 	} )
 } )					
 ```
@@ -135,13 +135,13 @@ A node that represents a heading in the text, will be used for analysis in some 
 
 ```js
 new Heading( {
-	type: "heading"
-	level: 2
-	startIndex: 0
-	endIndex: 26
-	new TextContainer( {
-		text: "This is a heading."
-		formatting: []
+	"type": "heading";
+	"level": 2;
+	"startIndex": 0;
+	"endIndex": 26;
+	"textContainer": new TextContainer( {
+		text: "This is a heading.";
+		formatting: [];
 	} )
 } )					
 ```
@@ -150,35 +150,31 @@ new Heading( {
 
 
 ### StructuredNode
-A node that represents a piece of structure that is present in the original text, but is not relevant for the further analysis of the text. Talking about HTML, this would encompass things like `<div>`, `<section>`, `<aside>`, `<fieldset>` and other HTML block elements. StructuredNode can have a `textContainer` and/or `children`, an array of any Nodes (including StructuredNode itself). Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2024).
+A node that represents a piece of structure that is present in the original text, but is not relevant for the further analysis of the text. Talking about HTML, this would encompass things like `<div>`, `<section>`, `<aside>`, `<fieldset>` and other HTML block elements. StructuredNode should have `children`, an array of any Nodes (including StructuredNode itself) and a `tag`. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2024).
 
 <details>
 <summary>Example of a StructuredNode</summary>
 
 ```html
 <div>
-	This is a sentence.
 	<p>This is a paragraph.</p>
 </div>
 ```
 
 ```js
 new StructuredNode( {
-	type: "structuredNode"
-	startIndex: 0;
-	endIndex: 56;
-	children: [
-		new TextContainer( {
-			text: "This is a sentence."
-			formatting: []
-		} )
+	"type": "structuredNode";
+	"tag": "div";
+	"startIndex": 0;
+	"endIndex": 56;
+	"children": [
 		new Paragraph( {
-			type: "paragraph"
-			startIndex: 24
-			endIndex: 51
-			new TextContainer( {
-				text: "This is a paragraph."
-				formatting: []
+			"type": "paragraph"
+			"startIndex": 24
+			"endIndex": 51
+			"textContainer": new TextContainer( {
+				"text": "This is a paragraph."
+				"formatting": []
 			} )
 		} )
 	]
@@ -187,8 +183,93 @@ new StructuredNode( {
 
 </details>
 
+### ListItem 
+A node that represents an item inside the **List** (see below). ListItems are detected in the text based on HTML tags `<li>` or as multiple `*` signs separated by newlines. `ListItem` should have `children`, which (just like for **StructuredNode**) can be any Node element (**Paragraph**, **Heading**, **List**, **StructuredNode**), but `ListItem` itself can only be a child of a **List**. If a `ListItem` has just a simple string of text, we make a Paragraph around the text (for consistency). Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2021).
 
-### List: #2022
-### ListItem: #2021
+<details>
+<summary>Example of a ListItem</summary>
+
+```html
+<li>Coffee</li>
+```
+
+```js
+new ListItem({
+	"type": "listItem",
+	"startIndex": 0,
+	"endIndex": 14,
+	"children": [ 
+		new Paragraph(
+			"type": "paragraph";
+			"startIndex": 4;
+			"endIndex": 9;
+			"textContainer": new TextContainer( {
+				text: "Coffee";
+				formatting: [];
+			} )	
+		)
+	],
+} )
+```
+</details>
+
+### List
+A node that represents something that is structured as a list in the text. This can be from the HTML counterparts, `<ul>` and `<ol>`. But it can also be created if we find consecutive `<li>` elements or if we find multiple `*` signs separated by newlines. Just like **StructuredNode**, List should have `children`, but it can only take one type of children - `ListItem`s. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2022).
+
+<details>
+<summary>Example of a List</summary>
+
+```html
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+</ul>
+```
+
+```js
+new List({
+	"startIndex": 0,
+	"endIndex": 35,
+	"ordered": true,
+	"tag": "ul"
+	"items": [ 
+		new ListItem({
+			"type": "listItem",
+			"startIndex": 5,
+			"endIndex": 18,
+			"children": [ 
+				new Paragraph(
+					"type": "paragraph";
+					"startIndex": 9;
+					"endIndex": 14;
+					"textContainer": new TextContainer( {
+						text: "Coffee";
+						formatting: [];
+					} )	
+				)
+			],
+		} ),
+		new ListItem({
+			"type": "listItem",
+			"startIndex": 19,
+			"endIndex": 31,
+			"children": [ 
+				new Paragraph(
+					"type": "paragraph";
+					"startIndex": 23;
+					"endIndex": 26;
+					"textContainer": new TextContainer( {
+						text: "Tea";
+						formatting: [];
+					} )	
+				)
+			],
+		} ) 
+	],
+} )
+```
+</details>
+
+
 ### StructuredIrrelevant: #2025
 ### Whitespace: #2027
