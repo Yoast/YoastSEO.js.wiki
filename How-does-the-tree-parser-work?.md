@@ -96,7 +96,7 @@ new TextContainer( {
 
 
 ### Node
-A meta-element that encompasses all structural (=node) elements besides TextContainer. It has `type`, `startIndex` and `endIndex` attributes, which these structural elements inherit. Developed [here].(https://github.com/Yoast/YoastSEO.js/issues/2051).
+A meta-element that encompasses all structural (=node) elements besides TextContainer. It has `type`, `startIndex` and `endIndex` attributes, which these structural elements inherit. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2051).
 
 ### Paragraph
 A node that represents a paragraph of text, will be used for analysis in some assessments. The Paragraph has a `textContainer` with plain text and a markup. It also has a `tag` attrubute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2017).
