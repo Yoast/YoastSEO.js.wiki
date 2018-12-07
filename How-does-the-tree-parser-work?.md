@@ -1,5 +1,5 @@
 ## What does the tree parser do?
-The tree parser takes a marked-up text (e.g., HTML, Gutenblocks, Markdown) and transforms them into a tree-like structure of nodes. 
+The tree parser takes a marked-up text (e.g., HTML, Gutenblocks, Markdown) and transforms it into a tree-like structure of nodes. 
 
 <details>
 <summary>Example</summary>
@@ -19,16 +19,16 @@ Output:
 tree = {
 	"children": [
 		new StructuredNode( {
-			"startIndex": 0;
-			"endIndex": 175;
+			"startIndex": 0,
+			"endIndex": 175,
 			"children": [
 				new StructuredNode( {
-					"startIndex": 9;
-					"endIndex": 165;
+					"startIndex": 9,
+					"endIndex": 165,
 					"children": [
 						new Paragraph( {
-							"startIndex": 14;
-							"endIndex": 159;
+							"startIndex": 14,
+							"endIndex": 159,
 							"textContainer": new TextContainer( {
 								"text": "This sentence needs to be read to have value as a sentence.",
 								"formatting": [
@@ -66,7 +66,7 @@ tree = {
 </details>
 
 ## Elements of the parser structure
-The parser structure consists of **Node elements** and a very special **TextContainer**. The **TextContainer** contains plain text together with its markup and it is meant to be used by **Node elements**. The **Node elements** contain all functional blocks of the input text, such as paragraphs, headings, lists, list items, etc. Those node elements that serve input to the analysis within YoastSEO.js (e.g., Paragraph) necessarily include at least one textContainer within their internal structure. The rest of the node elements (irrelevant for YoastSEO.js analysis) might contain no TextContainer (e.g., Whitespace).
+The parser structure consists of **Node elements** and a very special **TextContainer**. The **TextContainer** contains plain text together with its markup and it is meant to be used by **Node elements**. The **Node elements** contain all functional blocks of the input text, such as paragraphs, headings, lists, list items, etc. Node elements that serve input to the analysis within YoastSEO.js (e.g., Paragraph) necessarily include at least one textContainer within their internal structure. The rest of the node elements (irrelevant for YoastSEO.js analysis) contain no TextContainer (e.g., Whitespace).
 
 ### TextContainer
 The Text element represents a piece of text that can be read by a reader. It contains a plain `text` attribute, which is used for our analysis, and an array of `formatting` elements, that represent phrasing content. Formatting elements contain the `tag` name, `start` and `end` of the formatting element and any attributes that belong to the formatting element. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2018).
@@ -96,7 +96,7 @@ new TextContainer( {
 
 
 ### Node
-A meta-element that encompasses all structural elements besides TextContainer. It has `type`, `start` and `end` attributes, which these structural elements inherit. Developed [here].(https://github.com/Yoast/YoastSEO.js/issues/2051).
+A meta-element that encompasses all structural (=node) elements besides TextContainer. It has `type`, `startIndex` and `endIndex` attributes, which these structural elements inherit. Developed [here].(https://github.com/Yoast/YoastSEO.js/issues/2051).
 
 ### Paragraph
 A node that represents a paragraph of text, will be used for analysis in some assessments. The Paragraph has a `textContainer` with plain text and a markup. It can also register Paragraph-specific information (e.g., tags) if needed in the future. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2017).
@@ -110,12 +110,12 @@ A node that represents a paragraph of text, will be used for analysis in some as
 
 ```js
 new Paragraph( {
-	"type": "paragraph";
-	"startIndex": 0;
-	"endIndex": 26;
+	"type": "paragraph",
+	"startIndex": 0,
+	"endIndex": 26,
 	"textContainer": new TextContainer( {
-		text: "This is a paragraph.";
-		formatting: [];
+		text: "This is a paragraph.",
+		formatting: [],
 	} )
 } )					
 ```
@@ -124,7 +124,7 @@ new Paragraph( {
 
 
 ### Heading
-A node that represents a heading in the text, will be used for analysis in some assessments. The Heading has a `textContainer` with plain text and a markup and a `level` attribute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2020).
+A node that represents a heading in the text, will be used for analysis in some assessments. The Heading has a `textContainer` with plain text and a markup, as well as a `level` attribute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2020).
 
 <details>
 <summary>Example of a Heading</summary>
@@ -136,9 +136,9 @@ A node that represents a heading in the text, will be used for analysis in some 
 ```js
 new Heading( {
 	"type": "heading";
-	"level": 2;
 	"startIndex": 0;
 	"endIndex": 26;
+	"level": 2;
 	"textContainer": new TextContainer( {
 		text: "This is a heading.";
 		formatting: [];
@@ -150,7 +150,7 @@ new Heading( {
 
 
 ### StructuredNode
-A node that represents a piece of structure that is present in the original text, but is not relevant for the further analysis of the text. Talking about HTML, this would encompass things like `<div>`, `<section>`, `<aside>`, `<fieldset>` and other HTML block elements. StructuredNode should have `children`, an array of any Nodes (including StructuredNode itself) and a `tag`. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2024).
+A node that represents a piece of structure that is present in the original text, but is not relevant for the further analysis of the text per se. Talking about HTML, this would encompass things like `<div>`, `<section>`, `<aside>`, `<fieldset>` and other HTML block elements. StructuredNode should have `children`, an array of any Nodes (including StructuredNode itself) and a `tag`. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2024).
 
 <details>
 <summary>Example of a StructuredNode</summary>
@@ -163,18 +163,18 @@ A node that represents a piece of structure that is present in the original text
 
 ```js
 new StructuredNode( {
-	"type": "structuredNode";
-	"tag": "div";
-	"startIndex": 0;
-	"endIndex": 56;
+	"type": "structuredNode",
+	"startIndex": 0,
+	"endIndex": 56,
+	"tag": "div",
 	"children": [
 		new Paragraph( {
-			"type": "paragraph"
-			"startIndex": 24
-			"endIndex": 51
+			"type": "paragraph",
+			"startIndex": 24,
+			"endIndex": 51,
 			"textContainer": new TextContainer( {
-				"text": "This is a paragraph."
-				"formatting": []
+				"text": "This is a paragraph.",
+				"formatting": [],
 			} )
 		} )
 	]
@@ -184,7 +184,7 @@ new StructuredNode( {
 </details>
 
 ### ListItem 
-A node that represents an item inside the **List** (see below). ListItems are detected in the text based on HTML tags `<li>` or as multiple `*` signs separated by newlines. `ListItem` should have `children`, which (just like for **StructuredNode**) can be any Node element (**Paragraph**, **Heading**, **List**, **StructuredNode**), but `ListItem` itself can only be a child of a **List**. If a `ListItem` has just a simple string of text, we make a Paragraph around the text (for consistency). Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2021).
+A node that represents an item inside the `List` (see below). `ListItem`s are detected in the text based on HTML tags `<li>` or as multiple `*` signs separated by newlines. A `ListItem` should have `children`, which (just like for `StructuredNode`) can be any Node element (`Paragraph`, `Heading`, `List`, `StructuredNode`), but `ListItem` itself can only be a child of a `List`. If a `ListItem` has just a simple string of text, we make a `Paragraph` around the text (for consistency). Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2021).
 
 <details>
 <summary>Example of a ListItem</summary>
@@ -200,12 +200,12 @@ new ListItem({
 	"endIndex": 14,
 	"children": [ 
 		new Paragraph(
-			"type": "paragraph";
-			"startIndex": 4;
-			"endIndex": 9;
+			"type": "paragraph",
+			"startIndex": 4,
+			"endIndex": 9,
 			"textContainer": new TextContainer( {
-				text: "Coffee";
-				formatting: [];
+				text: "Coffee",
+				formatting: [],
 			} )	
 		)
 	],
@@ -214,7 +214,7 @@ new ListItem({
 </details>
 
 ### List
-A node that represents something that is structured as a list in the text. This can be from the HTML counterparts, `<ul>` and `<ol>`. But it can also be created if we find consecutive `<li>` elements or if we find multiple `*` signs separated by newlines. Just like **StructuredNode**, List should have `children`, but it can only take one type of children - `ListItem`s. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2022).
+A node that represents something that is structured as a list in the text. This can be from the HTML counterparts, `<ul>` and `<ol>`. A `List` can also be created if we find consecutive `<li>` elements or if we find multiple `*` signs separated by newlines. Just like `StructuredNode`, `List` should have `children`, but it can only take one type of children - `ListItem`s. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2022).
 
 <details>
 <summary>Example of a List</summary>
