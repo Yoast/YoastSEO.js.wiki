@@ -272,7 +272,7 @@ new List({
 
 
 ### StructuredIrrelevant
-A node that represents a piece of structured data from the text that is not relevant for the analysis of the text. Example from HTML for this includes `<script>`, `<style>` and `<pre>`. Besides all the `Node`-specific attributes, `StructuredIrrelevant` also has `content`, which is simply a copy of all the text within its block. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2025).
+A node that represents a piece of structured data from the text that is not relevant for the analysis of the text. Example from HTML for this includes `<script>`, `<style>` and `<pre>`. Besides all the `Node`-specific attributes, `StructuredIrrelevant` also has a `tag` attribute and a `content` attribute, which is simply a copy of all the text within its block. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2025).
 
 <details>
 <summary>Example of a StructuredIrrelevant</summary>
@@ -286,6 +286,7 @@ new StructuredIrrelevant( {
 	"type": "structuredIrrelevant",
 	"startIndex": 0,
 	"endIndex": 48,
+	"tag": "script",
 	"content": "This is a StructuredIrrelevant.",
 } )					
 ```
