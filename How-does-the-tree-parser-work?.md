@@ -271,5 +271,44 @@ new List({
 </details>
 
 
-### StructuredIrrelevant: #2025
-### Whitespace: #2027
+### StructuredIrrelevant
+A node that represents a piece of structured data from the text that is not relevant for the analysis of the text. Example from HTML for this includes `<script>`, `<style>` and `<pre>`. Besides all the `Node`-specific attributes, `StructuredIrrelevant` also has `content`, which is simply a copy of all the text within its block. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2025).
+
+<details>
+<summary>Example of a StructuredIrrelevant</summary>
+
+```html
+<script>This is a StructuredIrrelevant.</script>
+```
+
+```js
+new StructuredIrrelevant( {
+	"type": "structuredIrrelevant",
+	"startIndex": 0,
+	"endIndex": 48,
+	"content": "This is a StructuredIrrelevant.",
+} )					
+```
+
+</details>
+
+### Whitespace
+The Node that represents a bit of whitespace and has no impact on the text analysis. It is still unclear if this node is needed, though, given that we save `startIndex` and `endIndex` for every node. Similarly to `StructuredIrrelevant`, `Whitespace` has a `content` attrubute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2027).
+
+<details>
+<summary>Example of a Whitespace</summary>
+
+```html
+\t
+```
+
+```js
+new Whitespace( {
+	"type": "whitespace",
+	"startIndex": 0,
+	"endIndex": 2,
+	"content": "\t",
+} )					
+```
+
+</details>
