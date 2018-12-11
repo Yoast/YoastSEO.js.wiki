@@ -99,7 +99,7 @@ new TextContainer( {
 A meta-element that encompasses all structural (=node) elements besides TextContainer. It has `type`, `startIndex` and `endIndex` attributes, which these structural elements inherit. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2051).
 
 ### Paragraph
-A node that represents a paragraph of text, will be used for analysis in some assessments. The Paragraph has a `textContainer` with plain text and a markup. It also has a `tag` attrubute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2017).
+A node that represents a paragraph of text, will be used for analysis in some assessments. The Paragraph has a `textContainer` with plain text and a markup. It also has a `tag` attribute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2017).
 
 <details>
 <summary>Example of a Paragraph</summary>
@@ -295,7 +295,7 @@ new StructuredIrrelevant( {
 </details>
 
 ### Whitespace
-The Node that represents a bit of whitespace and has no impact on the text analysis. It is still unclear if this node is needed, though, given that we save `startIndex` and `endIndex` for every node. Similarly to `StructuredIrrelevant`, `Whitespace` has a `content` attrubute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2027).
+The Node that represents a bit of whitespace and has no impact on the text analysis. It is still unclear if this node is needed, though, given that we save `startIndex` and `endIndex` for every node. Similarly to `StructuredIrrelevant`, `Whitespace` has a `content` attribute. Developed [here](https://github.com/Yoast/YoastSEO.js/issues/2027).
 
 <details>
 <summary>Example of a Whitespace</summary>
