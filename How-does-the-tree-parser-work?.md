@@ -36,7 +36,7 @@ tree = {
 										"tag": "strong",
 										"attributes": null,
 										"startIndex": 5, // "This ".length
-										"startIndex": 13, // "This sentence".length
+										"endIndex": 13, // "This sentence".length
 									},
 									{
 										"tag": "strong",
@@ -45,13 +45,13 @@ tree = {
 											"data-extra": "pieceOfData"
 										},
 										"startIndex": 14, // "This sentence ".length
-										"startIndex": 30, // "This sentence needs to be read".length
+										"endIndex": 30, // "This sentence needs to be read".length
 									},
 									{
 										"tag": "em",
 										"attributes": null,
 										"startIndex": 23, // "This sentence needs to ".length
-										"startIndex": 25, // "This sentence needs to be".length
+										"endIndex": 25, // "This sentence needs to be".length
 									}
 								]
 							} )
@@ -86,7 +86,7 @@ new TextContainer( {
 			"tag": "strong",
 			"attributes": null,
 			"startIndex": 5,
-			"startIndex": 13,
+			"endIndex": 13,
 		},
 	]
 } )
