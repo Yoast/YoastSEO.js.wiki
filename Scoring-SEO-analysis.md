@@ -422,7 +422,7 @@ The scoring and feedback are the same in the recalibrated version. However, when
 | Red | -20 | Between 0 and 100 words (cornerstone: between 0 and 0) | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
 | Red | -10 (cornerstone: -20) | Between 100 and  200 words (cornerstone: between 0 and 300) | **Text length**: the text contains X words. This is far below the recommended minimum of 300 words. **Add more content**. |
 | Red | 3 (cornerstone: -20) | Between 200 and and 250 words (cornerstone: between 300 and 400) | **Text length**: the text contains X words. This is below the recommended minimum of 300 words. **Add more content**. |
-| Orange | 6 | Between 250 and 300 words (cornerstone: between 400 and 900) | **Text length**: the text contains X words. This is slightly below the recommended minimum of 300 words. **Add a bit more copy**. |
+| Orange | 6 | Between 250 and 300 words (cornerstone: between 400 and 900) | **Text length**: the text contains X words. This is slightly below the recommended minimum of 300 words. **Add a bit more copy**. (cornerstone: **Text length**: the text contains X words. This is below the recommended minimum of 900 words. **Add more content**.) |
 | Green | 9 | More than 300 words (cornerstone: 900) | **Text length**: the text contains X words. Good job! |
 
 
