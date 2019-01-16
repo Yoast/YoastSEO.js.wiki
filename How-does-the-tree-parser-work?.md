@@ -6,62 +6,104 @@ The tree parser takes a marked-up text (e.g., HTML, Gutenblocks, Markdown) and t
 Input:
 
 ```html
+<header>
+  <h1><b>Awesome</b> Content!</h1>
+</header>
 <section>
-	<div>
-		This <strong>sentence</strong> <strong class="className" data-extra="pieceOfData">needs to <em>be</em> read</strong> to have value as a sentence.
-	</div>
+  <p>You can parse this <a href='#content'>content</a> with the parser!</p>
+  <img src='./image.png' alt=''/>
 </section>
 ```
 
 Output:
 
 ```js
-tree = {
-	"children": [
-		new StructuredNode( {
-			"startIndex": 0,
-			"endIndex": 175,
-			"children": [
-				new StructuredNode( {
-					"startIndex": 9,
-					"endIndex": 165,
-					"children": [
-						new Paragraph( {
-							"startIndex": 14,
-							"endIndex": 159,
-							"textContainer": new TextContainer( {
-								"text": "This sentence needs to be read to have value as a sentence.",
-								"formatting": [
-									{
-										"tag": "strong",
-										"attributes": null,
-										"startIndex": 5, // "This ".length
-										"endIndex": 13, // "This sentence".length
-									},
-									{
-										"tag": "strong",
-										"attributes": {
-											"class": "className",
-											"data-extra": "pieceOfData"
-										},
-										"startIndex": 14, // "This sentence ".length
-										"endIndex": 30, // "This sentence needs to be read".length
-									},
-									{
-										"tag": "em",
-										"attributes": null,
-										"startIndex": 23, // "This sentence needs to ".length
-										"endIndex": 25, // "This sentence needs to be".length
-									}
-								]
-							} )
-						} )
-					]
-				} ),
-			],
-		} ),
-	],
-};
+StructuredNode {
+  type: "StructuredNode",
+  sourceStartIndex: 0,
+  sourceEndIndex: 172,
+  tag: "root",
+  children: [
+    StructuredNode {
+      type: "StructuredNode",
+      sourceStartIndex: 0,
+      sourceEndIndex: 49,
+      tag: "header",
+      children: [
+        Heading {
+          type: "Heading",
+          sourceStartIndex: 8,
+          sourceEndIndex: 40,
+          textContainer: {
+            text: "Awesome Content!",
+            formatting: [
+              FormattingElement {
+                type: "b",
+                attributes: null,
+                sourceStartIndex: 12,
+                sourceEndIndex: 26,
+                textStartIndex: 0,
+                textEndIndex: 7
+              }
+            ]
+          },
+          level: 1
+        }
+      ]
+    },
+    StructuredNode {
+      type: "StructuredNode",
+      sourceStartIndex: 49,
+      sourceEndIndex: 172,
+      tag: "section",
+      children: [
+        Paragraph {
+          type: "Paragraph",
+          sourceStartIndex: 58,
+          sourceEndIndex: 131,
+          textContainer: {
+            text: "You can parse this content with the parser!",
+            formatting: [
+              FormattingElement {
+                type: "a",
+                attributes: {
+                  href: "#content"
+                },
+                sourceStartIndex: 80,
+                sourceEndIndex: 110,
+                textStartIndex: 19,
+                textEndIndex: 26
+              }
+            ]
+          },
+          tag: "p"
+        },
+        Paragraph {
+          type: "Paragraph",
+          sourceStartIndex: 131,
+          sourceEndIndex: 162,
+          textContainer: {
+            text: "",
+            formatting: [
+              FormattingElement {
+                type: "img",
+                attributes: {
+                  src: "./image.png",
+                  alt: ""
+                },
+                sourceStartIndex: 131,
+                sourceEndIndex: 162,
+                textStartIndex: -31,
+                textEndIndex: -31
+              }
+            ]
+          },
+          tag: ""
+        }
+      ]
+    }
+  ]
+}
 ```
 </details>
 
@@ -79,17 +121,19 @@ This <strong>sentence</strong> needs to be read to have value as a sentence.
 ```
 
 ```js
-new TextContainer( {
-	"text": "This sentence needs to be read to have value as a sentence.",
-	"formatting": [
-		{
-			"tag": "strong",
-			"attributes": null,
-			"startIndex": 5,
-			"endIndex": 13,
-		},
-	]
-} )
+TextContainer {
+  text: "This sentence needs to be read to have value as a sentence.",
+  formatting: [
+    FormattingElement {
+      type: "strong",
+      attributes: null,
+      sourceStartIndex: 5,
+      sourceEndIndex: 30,
+      textStartIndex: 5,
+      textEndIndex: 13
+    }
+  ]
+}
 ```
 
 </details>
@@ -109,16 +153,16 @@ A node that represents a paragraph of text, will be used for analysis in some as
 ```
 
 ```js
-new Paragraph( {
-	"type": "paragraph",
-	"startIndex": 0,
-	"endIndex": 26,
-	"tag": "p",
-	"textContainer": new TextContainer( {
-		text: "This is a paragraph.",
-		formatting: [],
-	} )
-} )					
+Paragraph {
+  type: "Paragraph",
+  sourceStartIndex: 0,
+  sourceEndIndex: 27,
+  textContainer: TextContainer {
+    text: "This is a paragraph.",
+    formatting: []
+  },
+  tag: "p"
+}					
 ```
 
 </details>
@@ -135,16 +179,16 @@ A node that represents a heading in the text, will be used for analysis in some 
 ```
 
 ```js
-new Heading( {
-	"type": "heading";
-	"startIndex": 0;
-	"endIndex": 26;
-	"level": 2;
-	"textContainer": new TextContainer( {
-		text: "This is a heading.";
-		formatting: [];
-	} )
-} )					
+Heading {
+  type: "Heading",
+  sourceStartIndex: 0,
+  sourceEndIndex: 27,
+  textContainer: TextContainer {
+    "text": "This is a heading.",
+    "formatting": []
+  },
+  level: 2
+}					
 ```
 
 </details>
@@ -163,23 +207,24 @@ A node that represents a piece of structure that is present in the original text
 ```
 
 ```js
-new StructuredNode( {
-	"type": "structuredNode",
-	"startIndex": 0,
-	"endIndex": 56,
-	"tag": "div",
-	"children": [
-		new Paragraph( {
-			"type": "paragraph",
-			"startIndex": 24,
-			"endIndex": 51,
-			"textContainer": new TextContainer( {
-				"text": "This is a paragraph.",
-				"formatting": [],
-			} )
-		} )
-	]
-} )				
+StructuredNode {
+  type: "StructuredNode",
+  sourceStartIndex: 0,
+  sourceEndIndex: 37,
+  tag: "div",
+  children: [
+    Paragraph {
+      type: "Paragraph",
+      sourceStartIndex: 5,
+      sourceEndIndex: 31,
+      textContainer: {
+        text: "This is a paragraph",
+        formatting: []
+      },
+      tag: "p"
+    }
+  ]
+}			
 ```
 
 </details>
@@ -195,22 +240,23 @@ A node that represents an item inside the `List` (see below). `ListItem`s are de
 ```
 
 ```js
-new ListItem({
-	"type": "listItem",
-	"startIndex": 0,
-	"endIndex": 14,
-	"children": [ 
-		new Paragraph(
-			"type": "paragraph",
-			"startIndex": 4,
-			"endIndex": 9,
-			"textContainer": new TextContainer( {
-				text: "Coffee",
-				formatting: [],
-			} )	
-		)
-	],
-} )
+ListItem {
+  type: "ListItem",
+  sourceStartIndex: 0,
+  sourceEndIndex: 15,
+  children: [
+    Paragraph {
+      type: "Paragraph",
+      sourceStartIndex: 4,
+      sourceEndIndex: 10,
+      textContainer: {
+        text: "Coffee",
+        formatting: []
+      },
+      tag: ""
+    }
+  ]
+}
 ```
 </details>
 
@@ -228,46 +274,48 @@ A node that represents something that is structured as a list in the text. This 
 ```
 
 ```js
-new List({
-	"startIndex": 0,
-	"endIndex": 35,
-	"ordered": true,
-	"tag": "ul"
-	"items": [ 
-		new ListItem({
-			"type": "listItem",
-			"startIndex": 5,
-			"endIndex": 18,
-			"children": [ 
-				new Paragraph(
-					"type": "paragraph";
-					"startIndex": 9;
-					"endIndex": 14;
-					"textContainer": new TextContainer( {
-						text: "Coffee";
-						formatting: [];
-					} )	
-				)
-			],
-		} ),
-		new ListItem({
-			"type": "listItem",
-			"startIndex": 19,
-			"endIndex": 31,
-			"children": [ 
-				new Paragraph(
-					"type": "paragraph";
-					"startIndex": 23;
-					"endIndex": 26;
-					"textContainer": new TextContainer( {
-						text: "Tea";
-						formatting: [];
-					} )	
-				)
-			],
-		} ) 
-	],
-} )
+List {
+  type: "List",
+  sourceStartIndex: 0,
+  sourceEndIndex: 36,
+  ordered: false,
+  children: [
+    ListItem {
+      type: "ListItem",
+      sourceStartIndex: 4,
+      sourceEndIndex: 19,
+      children: [
+        Paragraph {
+          type: "Paragraph",
+          sourceStartIndex: 8,
+          sourceEndIndex: 14,
+          textContainer: {
+            text: "Coffee",
+            formatting: []
+          },
+          tag: ""
+        }
+      ]
+    },
+    ListItem {
+      type: "ListItem",
+      sourceStartIndex: 19,
+      sourceEndIndex: 31,
+      children: [
+        Paragraph {
+          type: "Paragraph",
+          sourceStartIndex: 23,
+          sourceEndIndex: 26,
+          textContainer: {
+            text: "Tea",
+            formatting: []
+          },
+          tag: ""
+        }
+      ]
+    }
+  ]
+}
 ```
 </details>
 
@@ -279,17 +327,17 @@ A node that represents a piece of structured data from the text that is not rele
 <summary>Example of a StructuredIrrelevant</summary>
 
 ```html
-<script>This is a StructuredIrrelevant.</script>
+<script>console.log( 'This is ignored.' );</script>
 ```
 
 ```js
-new StructuredIrrelevant( {
-	"type": "structuredIrrelevant",
-	"startIndex": 0,
-	"endIndex": 48,
-	"tag": "script",
-	"content": "This is a StructuredIrrelevant.",
-} )					
+Ignored {
+  type: "Ignored",
+  sourceStartIndex: 0,
+  sourceEndIndex: 51,
+  tag: "script",
+  content: "console.log( 'This is ignored.' );"
+}				
 ```
 
 </details>
@@ -305,11 +353,11 @@ The Node that represents a bit of whitespace and has no impact on the text analy
 ```
 
 ```js
-new Whitespace( {
-	"type": "whitespace",
-	"startIndex": 0,
-	"endIndex": 2,
-	"content": "\t",
+Whitespace {
+	type: "whitespace",
+	startIndex: 0,
+	endIndex: 2,
+	content: "\t",
 } )					
 ```
 
