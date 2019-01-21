@@ -45,7 +45,7 @@ In this way you can test any changes that were introduced in `YoastSEO.js` and/o
 11. `composer install`
 12. `grunt build:css`
 13. `grunt build:js`
-14. `grunt webpack:recalibration`
+14. `grunt webpack:recalibrationDev`
 15. Go to your `/VVV/www/wordpress-default/public_html/wp-config.php` and check if his line is commented
 
 `// define( 'YOAST_SEO_DEV_SERVER', true );`
