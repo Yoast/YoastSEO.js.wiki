@@ -250,7 +250,7 @@ Only H2 and H3 subheadings are considered. The boundaries for how many subheadin
 | Red | 3 | Less than 30% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: **Use more keyphrases or synonyms in your higher-level subheadings**! |
 | Red | 3 | More than 75% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: More than 75% of your higher-level subheadings reflect the topic of your copy. That's too much. **Don't over-optimize**! |
 | Green | 9 | Between 30 and 75% of H2/H3 headings reflect the topic | **Keyphrase in subheading**: (X of) your higher-level subheading(s) reflects the topic of your copy. Good job! |
-
+| Green | 9 | The only H2/H3 subheading used in the text reflects the topic | **Keyphrase in subheading**: Your higher-level subheading reflects the topic of your copy. Good job! |
 
 ### 6) Competing links
 
