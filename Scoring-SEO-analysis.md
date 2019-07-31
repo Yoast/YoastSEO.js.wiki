@@ -273,8 +273,6 @@ The feedback is returned only if a competing link is found.
 
 **Call to action URL**: https://yoa.st/33h (link placement is in bold in the feedback strings)
 
-### Regular version
-
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 2 | No keyword matches in the SEO title | **Keyphrase in title**: Not all the words from your keyphrase 'your_keyphrase_here' appear in the SEO title. **Try to write the exact match of your keyphrase in the SEO title**. |
