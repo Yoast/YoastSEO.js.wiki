@@ -1,8 +1,6 @@
 The SEO analysis is a collection of assessments that check how well a text performs with respect to SEO. Below is a detailed overview of how scores for the SEO assessments are calculated, as well as the feedback that each assessment returns.
 
-At the moment, the exact way in which the assessments relating to **keyphrase use** work depends on the language of the user, as well as on which version of the plugin they are using (Free or Premium). This is because of the continuous development of morphological support, and the fact that morphology features are currently restricted to the premium version. These differences in language- and version-dependent functionalities are also outlined below.
-
-In addition, there are some differences in the assessments (either availability of certain assessments or their functionality) when using the recalibrated version of the assessor. These differences will be indicated when applicable. 
+At the moment, the exact way in which the assessments relating to **keyphrase use** work depends on the language of the user, as well as on which version of the plugin they are using (Free or Premium). This is because of the continuous development of morphological support, and the fact that morphology features are currently restricted to the premium version. These differences in language- and version-dependent functionalities are also outlined below. 
 
 ## Overview
 Use the links below to quickly jump to the relevant information
@@ -29,7 +27,7 @@ Use the links below to quickly jump to the relevant information
   * [URL stopwords](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#16-url-stopwords-assessment)
   * [Length of meta description](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#17-length-of-meta-description)
   * [Text length for taxonomy pages](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#18-taxonomy-text-length-for-taxonomy-pages)
-  * [Single H1 assessment](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#19-single-h1-assessment-only-available-in-recalibrated-version)
+  * [Single H1 assessment](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#19-single-h1-assessment)
 
 ## How are keyphrase-related assessments affected by language and plugin version?
 
@@ -142,19 +140,6 @@ Per-word matching, filtering out of function words and morphological forms of ke
 
 **Call to action URL**: https://yoa.st/33j (link placement is in bold in the feedback strings)
 
-### Regular version
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | -999 | No focus keyword set | **Keyphrase length**: No focus keyphrase was set for this page. **Set a focus keyphrase in order to calculate your SEO score**. |
-| Red | 3 | Key phrase length > 8 words | **Keyphrase length**: The keyphrase is x words long. That's way more than the recommended maximum of 4 words. **Make it shorter**! |
-| Orange | 6 | Key phrase length between 5-8 words | **Keyphrase length**: The keyphrase is x words long. That's more than the recommended maximum of 4 words. **Make it shorter**! |
-| Green | 9 | Key phrase length between 1-4 words | **Keyphrase length**: Good job! |
-
-### Recalibrated version
-
-The maximum allowed keyphrase length is increased for languages without function word support.
-
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | -999 | No focus keyword set | **Keyphrase length**: No focus keyphrase was set for this page. **Set a focus keyphrase in order to calculate your SEO score**. |
@@ -176,20 +161,6 @@ The maximum allowed keyphrase length is increased for languages without function
 **Title URL**: https://yoa.st/33v (link placement is in bold in the feedback strings)
 
 **Call to action URL**: https://yoa.st/33w (link placement is in bold in the feedback strings)
-
-### Regular version
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | -50 | kd > 3.5 | **Keyphrase density**: X. This is way over the advised X maximum; the focus keyword was found X times. **Don't overoptimize**! |
-| Red | -10 | 2.5 < kd ≤ 3.5 | **Keyphrase density**: X. This is over the advised X maximum; the focus keyphrase was found X times. **Don't overoptimize**! |
-| Red | 4 | 0 kd | **Keyphrase density**: X. This is too low; the focus keyphrase was found X times. **Focus on your keyphrase**! |
-| Red | 4 | 0 < kd ≤ 0.5 | **Keyphrase density**: X. This is too low; the focus keyphrase was found X times. **Focus on your keyphrase**! |
-| Green | 9 | 0.5 < kd ≤ 2.5 | **Keyphrase density**: X. This is great! |
-
-### Recalibrated version
-
-In the recalibrated version, the recommended keyphrase density differs depending on whether morphological forms of keywords are available or not. In addition, keyphrase length is used as a weighting factor when calculating keyphrase density. In the feedback, the _number_ of recommended/found keyphrase occurrences is returned, rather than the keyphrase density itself. 
 
 | Bullet | Score | Criterion                                             | Feedback                                                                                                                                                                  |
 |--------|-------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -221,7 +192,7 @@ In the recalibrated version, the recommended keyphrase density differs depending
 
 ### 5) Keyphrase in subheadings
 
-**What it does**: Checks whether the subheadings reflect the topic of the copy (based on keyphrase or synonyms). A subheading is considered to reflect the topic if more than half (content) words from the keyphrase is used in it.
+**What it does**: Checks whether H2 and H3 subheadings reflect the topic of the copy (based on keyphrase or synonyms). For languages with function word support, a subheading is considered to reflect the topic if all content words from the keyphrase are used in it. For languages without function word support, a subheading is considered to reflect the topic if at least half of words from the keyphrase are used in it.
 
 **Uses synonyms**: yes
 
@@ -233,17 +204,6 @@ In the recalibrated version, the recommended keyphrase density differs depending
 
 **Call to action URL**: https://yoa.st/33n (link placement is in bold in the feedback strings)
 
-### Regular version
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange | 6 | None of subheadings reflect the topic | **Keyphrase in subheading**: **Use more keyphrases or synonyms in your subheadings**! |
-| Green | 9 | One subheading reflects the topic | **Keyphrase in subheading**: Your subheading reflects the topic of your copy. Good job! |
-| Green | 9 | More than one subheadings reflect the topic | **Keyphrase in subheading**: __ (out of __) subheadings reflect the topic of your copy. Good job! |
-
-### Recalibrated version
-
-Only H2 and H3 subheadings are considered. The boundaries for how many subheadings need to reflect the topic to obtain a green bullet are adjusted. For languages with function word support, a subheading is considered to reflect the topic if all content words from the keyphrase are used in it. For languages without function word support, a subheading is considered to reflect the topic if at least half of words from the keyphrase are used in it.
 
 | Bullet | Score | Criterion | Feedback |
 |--------|-------|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -290,19 +250,6 @@ The feedback is returned only if a competing link is found.
 
 **What is counted as a keyphrase match**: ≥50% of all (content) words from the keyphrase in the alt tag.
 
-### Regular version
-
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | 3 | No images | **Image alt attributes**: No images appear on this page. **Add some**! |
-| Orange (in cornerstone: Red) | 6 (in cornerstone: 3) | No images with keyphrase/synonyms in alt-tags | **Image alt attributes**: Images on this page do not have alt attributes with words from your keyphrase. **Fix that**! |
-| Green | 9 | At least one image has alt-tags with the focus keyword | **Image alt attributes**: Some images on this page contain alt attributes with words from your keyphrase! Good job! |
-
-### Recalibrated version
-
-When a copy has more than 4 images, a green bullet is only obtained when the percentage of images with alt-tags containing the keyphrase falls within specified boundaries.
-
 | Bullet | Score | Criterion | Feedback |
 |---------|-------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Red | 3 | No images | **Image alt attributes**: No images appear on this page. **Add some**! |
@@ -314,7 +261,7 @@ When a copy has more than 4 images, a green bullet is only obtained when the per
 
 ### 8) Page title keyword assessment
 
-**What it does**: Checks if the keyphrase is used in the page title.
+**What it does**: Checks if the keyphrase is used in the page title (when function words precede the keyphrase in the title they are filtered out when determining the position of the keyphrase in the title).
 
 **Uses synonyms**: no
 
@@ -334,10 +281,6 @@ When a copy has more than 4 images, a green bullet is only obtained when the per
 | Orange | 6 | SEO title contains the focus keyword (but not at beginning) | **Keyphrase in title**: The exact match of the focus keyphrase appears in the  SEO title, but not at the beginning. **Try move it to the beginning**. |
 | Orange | 6 | SEO title does not contain an exact match | **Keyphrase in title**: Does not contain the exact match. **Try to write the exact match of your keyphrase in the SEO title**. |
 | Green | 9 | SEO title contains the exact match of the focus keyword at beginning | **Keyphrase in title**: The exact match of the focus keyphrase appears at the beginning of the SEO title. Good job! |
-
-### Recalibrated version
-
-The scoring and feedback are the same in the recalibrated version. However, when function words precede the keyphrase in the title they are filtered out when determining the position of the keyphrase in the title.
 							
  							
 ### 9) URL keyword assessment
@@ -439,19 +382,6 @@ The scoring and feedback are the same in the recalibrated version. However, when
 
 **Call to action URL**: https://yoa.st/34g (link placement is in bold in the feedback strings)
 
-### Regular version
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | No links | **Outbound links**: No outbound links appear in this page. **Add some**! |
-| Orange | 7 | All links are no-followed | **Outbound links**: All outbound links on this page are nofollowed. **Add some normal links**. |
-| Green | 8 | There are both followed and no-followed links | **Outbound links**: There are both nofollowed and normal outbound links on this page. Good job! |
-| Green | 9 | All links are followed | **Outbound links**: Good job! |
-
-### Recalibrated version
-
-In the recalibrated version, the only change is that a red bullet (score 3) instead of orange (score 6) is returned when there are no outbound links on the page. 
-
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | 3 | No links | **Outbound links**: No outbound links appear in this page. **Add some**! |
@@ -499,44 +429,6 @@ In the recalibrated version, the only change is that a red bullet (score 3) inst
 | Green | 9 | Title width between 400 and 600 px | **SEO title width**: Good job! |
 
 
-### 15) URL length assessment (not available in recalibrated version)
-
-**What it does**: Checks if the URL has a good length.
-
-**When applies**: If there is a URL.
-
-**Name in code**: UrlLengthAssessment
-
-**Title URL**: https://yoa.st/35b (link placement is in bold in the feedback strings)
-
-**Call to action URL**: https://yoa.st/35c (link placement is in bold in the feedback strings)
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange (cornerstone: red) | 6 (cornerstone: 3) | Slug too long | **Slug too long**: The slug for this page is a bit long. **Shorten it**! |
-
-Feedback is only returned if a slug is too long. In case of normal length no feedback is provided.
-
-
-
-### 16) URL stopwords assessment (not available in recalibrated version)
-
-**What it does**: Checks if stop words are used in the URL.
-
-**When applies**: Always.
-
-**Name in code**: UrlStopWordsAssessment
-
-**Title URL**: https://yoa.st/34p (link placement is in bold in the feedback strings)
-
-**Call to action URL**: https://yoa.st/34q (link placement is in bold in the feedback strings)
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Orange | 5 | URL contains stopwords | **Slug stopwords**: The slug for this page contains X stop words. **Remove them**! |
-
-Feedback is only returned if there are stop words in the slug. Otherwise no feedback is provided.
-
 ### 17) Length of meta description
 
 **What it does**: Checks if the metadescription has a good length.
@@ -569,18 +461,6 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 
 **Call to action URL**: https://yoa.st/34k (link placement is in bold in the feedback strings)
 
-### Regular version
-
-|Bullet| Score | Criterion | Feedback |
-|------|------|---------|-------------|
-| Red | -20 | Between 0 and 50 | **Text length**: the text contains X words. This is far below the recommended minimum of 150 words. **Add more content**. |
-| Red | -10 | Between 50 and 100 words | **Text length**: the text contains X words. This is far below the recommended minimum of 150 words. **Add more content**. |
-| Orange | 5 | Between 100 and and 125 words | **Text length**: the text contains X words. This is below the recommended minimum of 150 words. **Add more content**. |
-| Orange | 7 | Between 125 and 150 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 150 words. **Add a bit more copy**. |
-| Green | 9 | More than 150 words | **Text length**: the text contains X words. Good job! |
-
-### Recalibrated version
-
 |Bullet| Score | Criterion | Feedback |
 |------|------|---------|-------------|
 | Red | -20 | Between 0 and 49 words | **Text length**: the text contains X words. This is far below the recommended minimum of 250 words. **Add more content**. |
@@ -589,7 +469,7 @@ Feedback is only returned if there are stop words in the slug. Otherwise no feed
 | Orange | 6 | Between 200 and 249 words | **Text length**: the text contains X words. This is slightly below the recommended minimum of 250 words. **Add a bit more copy**. |
 | Green | 9 | More than 250 words | **Text length**: the text contains X words. Good job! |
 
-### 19) Single H1 assessment (only available in recalibrated version)
+### 19) Single H1 assessment
 
 | Bullet | Score | Criterion                                                       | Feedback                                                                                                                                                          |
 |--------|-------|-----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
