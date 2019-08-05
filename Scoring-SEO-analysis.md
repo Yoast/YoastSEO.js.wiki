@@ -23,7 +23,6 @@ Use the links below to quickly jump to the relevant information
   * [Outbound links](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#12-outbound-links)
   * [Internal links](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#13-internal-links)
   * [Title width](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#14-title-width)
-  * [URL length](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#15-url-length-assessment)
   * [URL stopwords](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#16-url-stopwords-assessment)
   * [Length of meta description](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#17-length-of-meta-description)
   * [Text length for taxonomy pages](https://github.com/Yoast/YoastSEO.js/wiki/Scoring-SEO-analysis#18-taxonomy-text-length-for-taxonomy-pages)
