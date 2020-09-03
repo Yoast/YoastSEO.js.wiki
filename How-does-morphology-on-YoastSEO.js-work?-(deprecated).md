@@ -1,0 +1,1 @@
+The content of this page has moved [here](https://github.com/Yoast/javascript/wiki/How-does-morphology-on-yoastseo-work%3F).
