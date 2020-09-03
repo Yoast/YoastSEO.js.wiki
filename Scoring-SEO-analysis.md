@@ -1,1 +1,1 @@
-The content of this page has moved [here](https://github.com/Yoast/javascript/wiki/Scoring-SEO-analysis)。
+The content of this page has moved [here](https://github.com/Yoast/javascript/wiki/Scoring-SEO-analysis).
