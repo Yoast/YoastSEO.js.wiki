@@ -1,0 +1,1 @@
+The content of his page has moved [here](https://github.com/Yoast/javascript/wiki/How-does-the-tree-parser-work%3F).
